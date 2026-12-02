@@ -41,7 +41,8 @@ export default function SepticPumpingPage() {
             {content.description}
           </p>
           <ContentImage
-            className="mt-8 max-w-3xl"
+            className="mt-8 aspect-[4/3] max-h-[28rem] max-w-3xl"
+            cover
             src={media.septic.src}
             alt={media.septic.alt}
             width={media.septic.width}
@@ -123,6 +124,7 @@ export default function SepticPumpingPage() {
       <RelatedPosts
         posts={getPostsBySlugs([
           "dau-hieu-ham-cau-day",
+          "hut-ham-cau-tai-hien-truong",
           "khi-nao-can-hut-ham-cau",
         ])}
       />

@@ -6,6 +6,7 @@ import { PainPoints } from "@/components/sections/pain-points";
 import { ProcessSteps } from "@/components/sections/process-steps";
 import { ReasonsGrid } from "@/components/sections/reasons-grid";
 import { ServiceAreaSection } from "@/components/sections/service-area-section";
+import { CompletedWorks } from "@/components/sections/completed-works";
 import { ServiceGrid } from "@/components/sections/service-grid";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/ui/container";
@@ -45,6 +46,7 @@ export default function Home() {
         </Container>
       </section>
       <ServiceGrid />
+      <CompletedWorks />
       <ReasonsGrid />
       <ProcessSteps />
       <ServiceAreaSection />

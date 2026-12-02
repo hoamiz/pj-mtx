@@ -41,3 +41,8 @@ yarn-error.log*
 next-env.d.ts
 
 .vercel
+
+# Originals with plates / old phone / watermarks — not served
+/public/images/_raw/
+/public/images/1796*.jpg
+/public/videos/

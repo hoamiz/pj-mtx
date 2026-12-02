@@ -8,6 +8,7 @@ type ContentImageProps = {
   height: number;
   priority?: boolean;
   className?: string;
+  cover?: boolean;
 };
 
 export function ContentImage({
@@ -17,6 +18,7 @@ export function ContentImage({
   height,
   priority = false,
   className,
+  cover = false,
 }: ContentImageProps) {
   return (
     <div className={cn("overflow-hidden", className)}>
@@ -26,7 +28,11 @@ export function ContentImage({
         width={width}
         height={height}
         priority={priority}
-        className="h-auto w-full rounded-lg object-cover"
+        className={
+          cover
+            ? "h-full w-full rounded-lg object-cover"
+            : "h-auto w-full rounded-lg object-cover"
+        }
       />
     </div>
   );

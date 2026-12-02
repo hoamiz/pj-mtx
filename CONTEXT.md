@@ -127,6 +127,14 @@
 - Nội dung: MTX thực hiện dịch vụ; không bảng giá số; không trang phường; không CMS.
 - Footer nhãn Blog. Trang dịch vụ trỏ bài mới.
 
+## 02/12/2026 — Ảnh hiện trường + logo MTX
+
+- Header: `logo-mtx.png` wordmark nền trong suốt; desktop thêm chữ Môi Trường Xanh, không lặp MTX.
+- Hero giữ `hero-cover.jpg` (retouch bồn xe overlay chữ trông giả, không dùng).
+- Thông cống: máy lò xo bếp (crop logo tủ đông). Hút hầm: ống xuống hầm.
+- Mục **Công trình đã thực hiện** trên trang chủ. Không caption phường/SĐT. SĐT site vẫn 0962928125.
+- Ảnh thô (Timemark, 0786, biển) trong `public/images/_raw/` (gitignore).
+
 ## 26/11/2026 — Homepage mobile gọn + dialog Liên hệ desktop
 
 - Mobile: hero 1 câu, ẩn contactHint; intro ẩn body trùng H2; quy trình dùng `stepsMobile`; 3 link dưới CTA hero (Thông cống / Hút hầm cầu / Liên hệ).
@@ -149,3 +157,13 @@
 
 - `hero-cover.jpg`: ảnh thực tế-giống, xe hút hầm + ống/máy thông cống, nhà phố, không logo/chữ.
 - Alt: `Xe hút hầm cầu và thiết bị thông cống tại khu dân cư.`
+
+## 02/12/2026 — Công trình đã thực hiện (6 ảnh)
+
+- Gallery trang chủ: bếp lò xo, WC lò xo, đào ống, đục sàn, ống hút hầm, sân khu dân cư. Không caption phường/SĐT.
+- `work-be-san.jpg`: che số trên máy khoan. Không dùng ảnh WC có khách trong khung / Timemark / biển / 0786.
+
+## 02/12/2026 — Ảnh sạch thêm + 3 bài SEO
+
+- Gallery thêm: `work-be-san-ong-xanh.jpg`, `work-thong-cong-wc-tran.jpg` (crop khách), `work-xe-bon-hong.jpg` (che 0786 + biển trên bồn, giữ slogan sơn sẵn). Không public đuôi xe Timemark / cây xăng.
+- Blog: `thong-cong-bang-may-lo-xo`, `khi-nao-phai-dao-ong-duc-san`, `hut-ham-cau-tai-hien-truong`. `BlogPost.cover` + `images`. OG giữ wordmark. Không nhúng video.

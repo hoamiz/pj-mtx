@@ -46,7 +46,7 @@ export function SiteHeader() {
       <Container className="flex min-h-14 items-center justify-between gap-4 py-2">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-lg font-semibold tracking-wide text-brand"
+          className="inline-flex items-center gap-2.5"
           aria-label={`${siteConfig.shortName}, ${siteConfig.name}`}
         >
           <Image
@@ -54,10 +54,12 @@ export function SiteHeader() {
             alt=""
             width={media.logo.width}
             height={media.logo.height}
-            className="h-8 w-8 rounded-md"
+            className="h-8 w-auto md:h-10"
             priority
           />
-          {siteConfig.shortName}
+          <span className="hidden text-sm font-semibold tracking-wide text-brand md:inline">
+            {siteConfig.name}
+          </span>
         </Link>
         <nav aria-label="Điều hướng chính" className="hidden md:block">
           <NavLinks className="flex items-center gap-6" />

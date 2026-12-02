@@ -6,6 +6,7 @@ import { FAQList } from "@/components/sections/faq-list";
 import { ContactCTAGroup } from "@/components/sections/contact-cta";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/ui/container";
+import { ContentImage } from "@/components/ui/content-image";
 import { siteConfig } from "@/config/site";
 import {
   getPostBySlug,
@@ -96,6 +97,17 @@ export default async function BlogPostPage({ params }: PostPageProps) {
           <h1 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-ink md:text-4xl">
             {post.title}
           </h1>
+          {post.cover ? (
+            <ContentImage
+              className="mt-6 aspect-[4/3] max-h-[28rem] max-w-3xl"
+              cover
+              src={post.cover.src}
+              alt={post.cover.alt}
+              width={post.cover.width}
+              height={post.cover.height}
+              priority
+            />
+          ) : null}
           <div className="mt-4 max-w-3xl space-y-4 text-lg leading-relaxed text-muted">
             {post.intro.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
@@ -120,7 +132,7 @@ export default async function BlogPostPage({ params }: PostPageProps) {
             </nav>
           ) : null}
           <div className="mt-10 max-w-3xl space-y-10">
-            {post.sections.map((section) => {
+            {post.sections.map((section, index) => {
               const Heading = section.level === 3 ? "h3" : "h2";
 
               return (
@@ -143,6 +155,22 @@ export default async function BlogPostPage({ params }: PostPageProps) {
                     <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">
                       {section.bullets.map((item) => (
                         <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  ) : null}
+                  {index === 0 && post.images && post.images.length > 0 ? (
+                    <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+                      {post.images.map((image) => (
+                        <li key={image.src}>
+                          <ContentImage
+                            cover
+                            className="aspect-[4/3]"
+                            src={image.src}
+                            alt={image.alt}
+                            width={image.width}
+                            height={image.height}
+                          />
+                        </li>
                       ))}
                     </ul>
                   ) : null}

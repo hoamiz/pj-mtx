@@ -1,8 +1,11 @@
 import { dauHieuCongThoatNuocBiNghet } from "@/content/blog/dau-hieu-cong-thoat-nuoc-bi-nghet";
 import { dauHieuHamCauDay } from "@/content/blog/dau-hieu-ham-cau-day";
 import { giaThongCongHutHamCau } from "@/content/blog/gia-thong-cong-hut-ham-cau";
+import { hutHamCauTaiHienTruong } from "@/content/blog/hut-ham-cau-tai-hien-truong";
 import { khiNaoCanHutHamCau } from "@/content/blog/khi-nao-can-hut-ham-cau";
+import { khiNaoPhaiDaoOngDucSan } from "@/content/blog/khi-nao-phai-dao-ong-duc-san";
 import { nguyenNhanCongThoatNuocBiNghet } from "@/content/blog/nguyen-nhan-cong-thoat-nuoc-bi-nghet";
+import { thongCongBangMayLoXo } from "@/content/blog/thong-cong-bang-may-lo-xo";
 import type { BlogCategory, BlogPost } from "@/content/blog/types";
 
 export type { BlogCategory, BlogPost } from "@/content/blog/types";
@@ -12,8 +15,11 @@ export const postsHref = "/blog";
 export const posts: BlogPost[] = [
   dauHieuCongThoatNuocBiNghet,
   nguyenNhanCongThoatNuocBiNghet,
+  thongCongBangMayLoXo,
+  khiNaoPhaiDaoOngDucSan,
   dauHieuHamCauDay,
   khiNaoCanHutHamCau,
+  hutHamCauTaiHienTruong,
   giaThongCongHutHamCau,
 ];
 

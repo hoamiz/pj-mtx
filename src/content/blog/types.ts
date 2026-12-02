@@ -18,6 +18,13 @@ export type BlogLink = {
   label: string;
 };
 
+export type BlogImage = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+};
+
 export type BlogPost = {
   slug: string;
   category: BlogCategory;
@@ -27,6 +34,8 @@ export type BlogPost = {
   metaDescription: string;
   description: string;
   datePublished: string;
+  cover?: BlogImage;
+  images?: BlogImage[];
   intro: string[];
   sections: BlogSection[];
   faqs: BlogFaq[];

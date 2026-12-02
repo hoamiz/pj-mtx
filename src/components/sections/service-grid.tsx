@@ -28,7 +28,8 @@ export function ServiceGrid() {
                     alt={image.alt}
                     width={image.width}
                     height={image.height}
-                    className="px-5 pt-5"
+                    cover
+                    className="mx-5 mt-5 aspect-[4/3]"
                   />
                   <div className="flex flex-1 flex-col p-6 pt-5">
                     <h3 className="text-xl font-semibold text-ink">{service.title}</h3>

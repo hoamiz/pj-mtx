@@ -41,11 +41,20 @@ export default function DrainCleaningPage() {
             {content.description}
           </p>
           <ContentImage
-            className="mt-8 max-w-3xl"
+            className="mt-8 aspect-[4/3] max-h-[28rem] max-w-3xl"
+            cover
             src={media.drain.src}
             alt={media.drain.alt}
             width={media.drain.width}
             height={media.drain.height}
+          />
+          <ContentImage
+            className="mt-4 aspect-[4/3] max-h-[22rem] max-w-3xl"
+            cover
+            src={media.drainExtra.src}
+            alt={media.drainExtra.alt}
+            width={media.drainExtra.width}
+            height={media.drainExtra.height}
           />
           <ButtonLink href={contactHref} className="mt-8">
             Liên hệ tư vấn
@@ -121,7 +130,8 @@ export default function DrainCleaningPage() {
       <RelatedPosts
         posts={getPostsBySlugs([
           "dau-hieu-cong-thoat-nuoc-bi-nghet",
-          "nguyen-nhan-cong-thoat-nuoc-bi-nghet",
+          "thong-cong-bang-may-lo-xo",
+          "khi-nao-phai-dao-ong-duc-san",
         ])}
       />
       <ContactBanner title={content.closing.title} body={content.closing.body} />
