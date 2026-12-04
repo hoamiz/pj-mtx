@@ -191,47 +191,8 @@ def process_tank_side() -> tuple[int, int]:
     mask2 = cv2.dilate(cv2.bitwise_and(blue2, roi), np.ones((5, 5), np.uint8), iterations=1)
     out = cv2.inpaint(out, mask2, 5, cv2.INPAINT_NS)
     rgb = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
-    paint_tank_brand(rgb)
     save_jpeg(rgb, ROOT / "work-xe-bon-hong.jpg")
     return rgb.size
-
-
-def paint_tank_brand(im: Image.Image) -> None:
-    """Stencil-style lettering matching the original tank paint (no 0786 / plate)."""
-    width, height = im.size
-    layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-    fill = (48, 70, 138, 255)
-
-    def draw_spaced(
-        xy: tuple[int, int],
-        text: str,
-        font: ImageFont.FreeTypeFont,
-        tracking: int,
-    ) -> None:
-        x, y = xy
-        for ch in text:
-            for ox, oy in ((-2, 0), (2, 0), (0, -1), (0, 1), (-1, -1), (1, 1), (0, 0)):
-                draw.text((x + ox, y + oy), ch, font=font, fill=fill)
-            x += int(draw.textlength(ch, font=font)) + tracking
-
-    font1 = ImageFont.truetype(str(FONT), 90)
-    font2 = ImageFont.truetype(str(FONT), 86)
-    font3 = ImageFont.truetype(str(FONT), 56)
-    draw_spaced((240, 920), "MÔI TRƯỜNG XANH", font1, -6)
-    draw_spaced((300, 1028), "HÚT HẦM CẦU", font2, -5)
-    draw_spaced((340, 1140), "0962.928.125", font3, 0)
-
-    bbox = layer.getbbox()
-    if bbox:
-        band = layer.crop(bbox)
-        squeezed = band.resize((int(band.size[0] * 0.88), band.size[1]), Image.Resampling.BICUBIC)
-        condensed = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-        condensed.paste(squeezed, (bbox[0], bbox[1]), squeezed)
-        layer = condensed
-    layer = layer.rotate(-2.3, resample=Image.Resampling.BICUBIC, center=(680, 1060))
-    composed = Image.alpha_composite(im.convert("RGBA"), layer).convert("RGB")
-    im.paste(composed)
 
 
 def stash_unused() -> None:
