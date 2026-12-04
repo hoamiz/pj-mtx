@@ -167,3 +167,7 @@
 
 - Gallery thêm: `work-be-san-ong-xanh.jpg`, `work-thong-cong-wc-tran.jpg` (crop khách), `work-xe-bon-hong.jpg` (che 0786 + biển trên bồn, giữ slogan sơn sẵn). Không public đuôi xe Timemark / cây xăng.
 - Blog: `thong-cong-bang-may-lo-xo`, `khi-nao-phai-dao-ong-duc-san`, `hut-ham-cau-tai-hien-truong`. `BlogPost.cover` + `images`. OG giữ wordmark. Không nhúng video.
+
+## 04/12/2026 — Domain
+
+- `siteUrl`: `https://moitruongxanhbienhoa.com` (thay `https://lesontz.click`). Canonical, sitemap, robots, `metadataBase` lấy từ đây.

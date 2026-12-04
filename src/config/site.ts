@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "MTX",
   phone: "0962928125",
   zaloUrl: "https://zalo.me/0962928125",
-  siteUrl: "https://lesontz.click",
+  siteUrl: "https://moitruongxanhbienhoa.com",
   gaMeasurementId: "",
   serviceArea: "Biên Hòa, Đồng Nai",
   title: "Môi Trường Xanh MTX – Thông Cống, Hút Hầm Cầu Biên Hòa",
