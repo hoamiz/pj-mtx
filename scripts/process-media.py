@@ -191,8 +191,31 @@ def process_tank_side() -> tuple[int, int]:
     mask2 = cv2.dilate(cv2.bitwise_and(blue2, roi), np.ones((5, 5), np.uint8), iterations=1)
     out = cv2.inpaint(out, mask2, 5, cv2.INPAINT_NS)
     rgb = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
+    paint_tank_brand(rgb)
     save_jpeg(rgb, ROOT / "work-xe-bon-hong.jpg")
     return rgb.size
+
+
+def paint_tank_brand(im: Image.Image) -> None:
+    """Paint MTX name + website phone on the inpainted tank (no plate / 0786)."""
+    width, height = im.size
+    layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    blue = (22, 78, 148, 235)
+    shadow = (12, 40, 90, 90)
+
+    def draw_line(text: str, y: int, size: int) -> None:
+        font = ImageFont.truetype(str(FONT), size)
+        bbox = draw.textbbox((0, 0), text, font=font)
+        tw = bbox[2] - bbox[0]
+        x = (width - tw) // 2 - 40
+        draw.text((x + 2, y + 2), text, font=font, fill=shadow)
+        draw.text((x, y), text, font=font, fill=blue)
+
+    draw_line("MÔI TRƯỜNG XANH", 980, 92)
+    draw_line("0962.928.125", 1100, 78)
+    composed = Image.alpha_composite(im.convert("RGBA"), layer).convert("RGB")
+    im.paste(composed)
 
 
 def stash_unused() -> None:
