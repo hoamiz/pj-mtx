@@ -170,16 +170,29 @@ def process_wc_overflow() -> tuple[int, int]:
 
 
 def process_tank_side() -> tuple[int, int]:
+    import cv2
+    import numpy as np
+
     src = stash(
         "1796015239550_149876523406110304_149876523406110304_64ee20d7e71391b66401d3364a536afe.jpg"
     )
     im = Image.open(src).convert("RGB")
     im = im.crop((0, 40, 1750, 2500))
-    orange = sample_median(im, (500, 1480, 900, 1600))
-    cover_rect(im, (380, 1170, 920, 1420), orange)
-    cover_rect(im, (960, 1170, 1620, 1420), orange)
-    save_jpeg(im, ROOT / "work-xe-bon-hong.jpg")
-    return im.size
+    bgr = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+    hsv = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)
+    height, width = bgr.shape[:2]
+    roi = np.zeros((height, width), np.uint8)
+    cv2.rectangle(roi, (180, 820), (1680, 1480), 255, -1)
+    blue = cv2.inRange(hsv, np.array([90, 60, 30]), np.array([140, 255, 230]))
+    mask = cv2.dilate(cv2.bitwise_and(blue, roi), np.ones((7, 7), np.uint8), iterations=2)
+    out = cv2.inpaint(bgr, mask, 8, cv2.INPAINT_TELEA)
+    hsv2 = cv2.cvtColor(out, cv2.COLOR_BGR2HSV)
+    blue2 = cv2.inRange(hsv2, np.array([90, 60, 30]), np.array([140, 255, 230]))
+    mask2 = cv2.dilate(cv2.bitwise_and(blue2, roi), np.ones((5, 5), np.uint8), iterations=1)
+    out = cv2.inpaint(out, mask2, 5, cv2.INPAINT_NS)
+    rgb = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
+    save_jpeg(rgb, ROOT / "work-xe-bon-hong.jpg")
+    return rgb.size
 
 
 def stash_unused() -> None:
