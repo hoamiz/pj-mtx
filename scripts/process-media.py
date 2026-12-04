@@ -197,23 +197,39 @@ def process_tank_side() -> tuple[int, int]:
 
 
 def paint_tank_brand(im: Image.Image) -> None:
-    """Paint MTX name + website phone on the inpainted tank (no plate / 0786)."""
+    """Stencil-style lettering matching the original tank paint (no 0786 / plate)."""
     width, height = im.size
     layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(layer)
-    blue = (22, 78, 148, 235)
-    shadow = (12, 40, 90, 90)
+    fill = (48, 70, 138, 255)
 
-    def draw_line(text: str, y: int, size: int) -> None:
-        font = ImageFont.truetype(str(FONT), size)
-        bbox = draw.textbbox((0, 0), text, font=font)
-        tw = bbox[2] - bbox[0]
-        x = (width - tw) // 2 - 40
-        draw.text((x + 2, y + 2), text, font=font, fill=shadow)
-        draw.text((x, y), text, font=font, fill=blue)
+    def draw_spaced(
+        xy: tuple[int, int],
+        text: str,
+        font: ImageFont.FreeTypeFont,
+        tracking: int,
+    ) -> None:
+        x, y = xy
+        for ch in text:
+            for ox, oy in ((-2, 0), (2, 0), (0, -1), (0, 1), (-1, -1), (1, 1), (0, 0)):
+                draw.text((x + ox, y + oy), ch, font=font, fill=fill)
+            x += int(draw.textlength(ch, font=font)) + tracking
 
-    draw_line("MÔI TRƯỜNG XANH", 980, 92)
-    draw_line("0962.928.125", 1100, 78)
+    font1 = ImageFont.truetype(str(FONT), 90)
+    font2 = ImageFont.truetype(str(FONT), 86)
+    font3 = ImageFont.truetype(str(FONT), 56)
+    draw_spaced((240, 920), "MÔI TRƯỜNG XANH", font1, -6)
+    draw_spaced((300, 1028), "HÚT HẦM CẦU", font2, -5)
+    draw_spaced((340, 1140), "0962.928.125", font3, 0)
+
+    bbox = layer.getbbox()
+    if bbox:
+        band = layer.crop(bbox)
+        squeezed = band.resize((int(band.size[0] * 0.88), band.size[1]), Image.Resampling.BICUBIC)
+        condensed = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        condensed.paste(squeezed, (bbox[0], bbox[1]), squeezed)
+        layer = condensed
+    layer = layer.rotate(-2.3, resample=Image.Resampling.BICUBIC, center=(680, 1060))
     composed = Image.alpha_composite(im.convert("RGBA"), layer).convert("RGB")
     im.paste(composed)
 
