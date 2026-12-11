@@ -171,3 +171,7 @@
 ## 04/12/2026 — Domain
 
 - `siteUrl`: `https://moitruongxanhbienhoa.com` (thay `https://lesontz.click`). Canonical, sitemap, robots, `metadataBase` lấy từ đây.
+
+## 11/12/2026 — GA4
+
+- `gaMeasurementId`: `G-KGTM250DF4`. `GaScripts` + `page_view` theo `pathname`. `anonymize_ip`. Event Zalo/gọi/`view_service` không gửi SĐT/tên. Privacy dùng `bodyWithAnalytics`.

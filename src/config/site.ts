@@ -4,7 +4,7 @@ export const siteConfig = {
   phone: "0962928125",
   zaloUrl: "https://zalo.me/0962928125",
   siteUrl: "https://moitruongxanhbienhoa.com",
-  gaMeasurementId: "",
+  gaMeasurementId: "G-KGTM250DF4",
   serviceArea: "Biên Hòa, Đồng Nai",
   title: "Môi Trường Xanh MTX – Thông Cống, Hút Hầm Cầu Biên Hòa",
   role: "Môi Trường Xanh (MTX) cung cấp dịch vụ thông cống và hút hầm cầu tại Biên Hòa, Đồng Nai. Khách hàng có thể liên hệ trực tiếp qua Zalo hoặc điện thoại để được tư vấn.",
