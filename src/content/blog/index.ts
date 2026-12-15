@@ -4,6 +4,9 @@ import { giaThongCongHutHamCau } from "@/content/blog/gia-thong-cong-hut-ham-cau
 import { hutHamCauTaiHienTruong } from "@/content/blog/hut-ham-cau-tai-hien-truong";
 import { khiNaoCanHutHamCau } from "@/content/blog/khi-nao-can-hut-ham-cau";
 import { khiNaoPhaiDaoOngDucSan } from "@/content/blog/khi-nao-phai-dao-ong-duc-san";
+import { khongXaGiayUotXuongBonCau } from "@/content/blog/khong-xa-giay-uot-xuong-bon-cau";
+import { luoiChanTocNhaTamHanCheNghetCong } from "@/content/blog/luoi-chan-toc-nha-tam-han-che-nghet-cong";
+import { meoVeSinhBonRuaKhongDoDauMo } from "@/content/blog/meo-ve-sinh-bon-rua-khong-do-dau-mo";
 import { nguyenNhanCongThoatNuocBiNghet } from "@/content/blog/nguyen-nhan-cong-thoat-nuoc-bi-nghet";
 import { thongCongBangMayLoXo } from "@/content/blog/thong-cong-bang-may-lo-xo";
 import type { BlogCategory, BlogPost } from "@/content/blog/types";
@@ -13,6 +16,9 @@ export type { BlogCategory, BlogPost } from "@/content/blog/types";
 export const postsHref = "/blog";
 
 export const posts: BlogPost[] = [
+  meoVeSinhBonRuaKhongDoDauMo,
+  luoiChanTocNhaTamHanCheNghetCong,
+  khongXaGiayUotXuongBonCau,
   dauHieuCongThoatNuocBiNghet,
   nguyenNhanCongThoatNuocBiNghet,
   thongCongBangMayLoXo,

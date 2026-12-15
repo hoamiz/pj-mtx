@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Blog thông cống và hút hầm cầu Biên Hòa",
   description:
-    "Bài viết của Môi Trường Xanh (MTX) về dấu hiệu nghẹt cống, hầm đầy, khi nào hút hầm và yếu tố ảnh hưởng chi phí tại Biên Hòa, Đồng Nai.",
+    "Bài viết của Môi Trường Xanh (MTX) về dấu hiệu nghẹt cống, mẹo vệ sinh hạn chế tắc ống, hầm đầy, khi nào hút hầm và chi phí tại Biên Hòa, Đồng Nai.",
   path: postsHref,
 });
 

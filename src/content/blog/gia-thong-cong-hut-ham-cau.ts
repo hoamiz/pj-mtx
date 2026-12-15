@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/content/blog/types";
+import { media } from "@/content/media";
 
 export const giaThongCongHutHamCau: BlogPost = {
   slug: "gia-thong-cong-hut-ham-cau",
@@ -11,6 +12,12 @@ export const giaThongCongHutHamCau: BlogPost = {
   description:
     "Vì sao không có một mức giá cho mọi nhà, yếu tố ảnh hưởng chi phí, và câu hỏi nên làm rõ trước khi đồng ý.",
   datePublished: "2026-11-25",
+  cover: {
+    src: media.blogGiaChiPhi.src,
+    alt: media.blogGiaChiPhi.alt,
+    width: media.blogGiaChiPhi.width,
+    height: media.blogGiaChiPhi.height,
+  },
   intro: [
     "Giá thông cống hút hầm cầu không thể gói trong một con số cho mọi trường hợp. Cùng nhu cầu “thông cống Biên Hòa” hay “báo giá hút hầm cầu”, khối lượng việc, vị trí ống hoặc hầm, và xe vào được hay không đều khác nhau. Bài này giải thích yếu tố ảnh hưởng chi phí để bạn hỏi đúng trước khi đồng ý sử dụng dịch vụ.",
     "Môi Trường Xanh (MTX) tư vấn và báo giá theo tình trạng thực tế. Website không có bảng giá số, không có mức “từ … đồng”, không so sánh “rẻ nhất”.",
@@ -22,7 +29,7 @@ export const giaThongCongHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Thông cống có thể là tắc nông miệng thoát hoặc tắc sâu ống ngang. Hút hầm có thể là hầm nhỏ gần cổng hoặc hầm xa, hẻm hẹp. Gộp thành một giá niêm yết khiến khách hiểu nhầm và không đúng việc sẽ làm.",
-        "Chi phí thông đường ống thoát nước và chi phí hút hầm là hai nhóm việc. MTX báo từng hạng mục sau khi nắm việc, không bán “gói ẩn” trên bài viết.",
+        "Chi phí thông đường ống thoát nước và chi phí hút hầm là hai nhóm việc. MTX báo từng hạng mục sau khi nắm việc, không gộp thành một gói ẩn.",
       ],
     },
     {
@@ -80,7 +87,7 @@ export const giaThongCongHutHamCau: BlogPost = {
     {
       question: "Khảo sát có mất phí không?",
       answer:
-        "Điều kiện cụ thể trao đổi khi liên hệ, không ghi số trên bài. Hãy hỏi MTX trước khi hẹn.",
+        "Điều kiện cụ thể trao đổi khi liên hệ. Hãy hỏi MTX trước khi hẹn.",
     },
     {
       question: "Làm cả thông cống và hút hầm thì tính sao?",

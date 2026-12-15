@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/content/blog/types";
+import { media } from "@/content/media";
 
 export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
   slug: "nguyen-nhan-cong-thoat-nuoc-bi-nghet",
@@ -11,6 +12,12 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
   description:
     "Vì sao ống tắc, việc nhà có thể làm để giảm tái nghẹt, và giới hạn của tự xử lý.",
   datePublished: "2026-11-25",
+  cover: {
+    src: media.blogNguyenNhanNghet.src,
+    alt: media.blogNguyenNhanNghet.alt,
+    width: media.blogNguyenNhanNghet.width,
+    height: media.blogNguyenNhanNghet.height,
+  },
   intro: [
     "Nguyên nhân nghẹt cống thường là sự tích tụ từ nhiều ngày: tóc, dầu mỡ, cặn xà phòng, rác sàn — chứ không phải một lần xả nước. Hiểu nguyên nhân giúp hạn chế tái diễn và biết lúc nào việc tự xử lý không còn đủ. Bài viết phục vụ hộ gia đình, nhà trọ và cửa hàng tại Biên Hòa, Đồng Nai.",
     "Không phải mọi tắc đều cùng một cách xử lý. Ống bếp khác ống nhà tắm; ống mới khác ống cũ. MTX tư vấn thông đường ống thoát nước theo tình trạng thực tế, không áp một quy trình cứng cho mọi nhà.",
@@ -110,7 +117,10 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
         "Có thể, nếu nguyên nhân là thói quen hoặc đoạn ống dễ đọng. MTX tư vấn cách hạn chế; không cam kết không bao giờ tắc lại.",
     },
   ],
-  relatedSlugs: ["dau-hieu-cong-thoat-nuoc-bi-nghet", "gia-thong-cong-hut-ham-cau"],
+  relatedSlugs: [
+    "dau-hieu-cong-thoat-nuoc-bi-nghet",
+    "luoi-chan-toc-nha-tam-han-che-nghet-cong",
+  ],
   serviceLinks: [
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],

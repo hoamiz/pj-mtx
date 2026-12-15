@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/content/blog/types";
+import { media } from "@/content/media";
 
 export const khiNaoCanHutHamCau: BlogPost = {
   slug: "khi-nao-can-hut-ham-cau",
@@ -11,6 +12,12 @@ export const khiNaoCanHutHamCau: BlogPost = {
   description:
     "Dấu hiệu, vì sao không có lịch hút chung, và thông tin nên chuẩn bị trước khi liên hệ MTX.",
   datePublished: "2026-11-25",
+  cover: {
+    src: media.blogKhiNaoHutHam.src,
+    alt: media.blogKhiNaoHutHam.alt,
+    width: media.blogKhiNaoHutHam.width,
+    height: media.blogKhiNaoHutHam.height,
+  },
   intro: [
     "Khi nào cần hút hầm cầu phụ thuộc tình trạng thực tế, không phụ thuộc một mốc tháng cố định cho mọi nhà. Hộ gia đình ít người khác nhà trọ; mặt tiền khác hẻm sâu. Bài này giúp bạn kiểm tra dấu hiệu, hiểu vì sao không nên áp một chu kỳ chung, và chuẩn bị thông tin trước khi liên hệ Môi Trường Xanh (MTX).",
     "Đây là nội dung informational kết hợp commercial investigation: bạn tự quan sát được phần an toàn, còn kết luận hút hay chưa hút thuộc khảo sát. MTX thực hiện hút hầm cầu tại Biên Hòa, Đồng Nai; không cam kết thời gian có mặt cố định trên website.",
@@ -64,7 +71,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Hút hầm cần đưa ống từ xe đến nắp hầm. Hẻm hẹp, cấm đỗ, sân nhiều bậc hoặc nắp trong nhà vệ sinh chật ảnh hưởng cách làm và thời gian. Không đo chính xác bề rộng hẻm cũng được; mô tả “xe hơi vào được / chỉ xe máy / phải đi bộ” là hữu ích.",
-        "MTX không khẳng định mọi hẻm đều tiếp cận giống nhau. Khảo sát thực tế trước khi thống nhất phương án. Chi phí có thể bị ảnh hưởng bởi khoảng cách ống và mặt bằng — trao đổi trước khi làm, không ghi số trên bài.",
+        "MTX không khẳng định mọi hẻm đều tiếp cận giống nhau. Khảo sát thực tế trước khi thống nhất phương án. Chi phí có thể bị ảnh hưởng bởi khoảng cách ống và mặt bằng — trao đổi trước khi làm.",
       ],
     },
     {
@@ -73,7 +80,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Liên hệ Zalo hoặc điện thoại MTX trên website. Nêu các mục đã chuẩn bị. MTX khảo sát khi cần, tư vấn dịch vụ hút hầm cầu Biên Hòa, thống nhất lịch rồi thực hiện.",
-        "Nếu đổi giờ, báo sớm. Thanh toán và điều kiện bảo hành (nếu áp dụng) trao đổi trực tiếp, không bịa số tháng trên bài viết.",
+        "Nếu đổi giờ, báo sớm. Thanh toán và điều kiện bảo hành (nếu áp dụng) trao đổi trực tiếp khi liên hệ.",
       ],
     },
   ],

@@ -175,3 +175,8 @@
 ## 11/12/2026 — GA4
 
 - `gaMeasurementId`: `G-KGTM250DF4`. `GaScripts` + `page_view` theo `pathname`. `anonymize_ip`. Event Zalo/gọi/`view_service` không gửi SĐT/tên. Privacy dùng `bodyWithAnalytics`.
+
+## 15/12/2026 — Blog mẹo vệ sinh
+
+- 3 bài `drain`: `meo-ve-sinh-bon-rua-khong-do-dau-mo`, `luoi-chan-toc-nha-tam-han-che-nghet-cong`, `khong-xa-giay-uot-xuong-bon-cau`. Không giá, không hóa chất.
+- Cover blog: 8 ảnh minh họa riêng (`blog-*.jpg`), alt ghi không phải công trình MTX. Ảnh `work-*` giữ cho bài hiện trường / gallery, không dùng làm cover bài mẹo.

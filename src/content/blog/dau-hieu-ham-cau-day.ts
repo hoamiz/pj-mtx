@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/content/blog/types";
+import { media } from "@/content/media";
 
 export const dauHieuHamCauDay: BlogPost = {
   slug: "dau-hieu-ham-cau-day",
@@ -11,6 +12,12 @@ export const dauHieuHamCauDay: BlogPost = {
   description:
     "Biểu hiện thường gặp khi hầm đầy, cách phân biệt với tắc ống, và vì sao không tự can thiệp vào hầm.",
   datePublished: "2026-11-25",
+  cover: {
+    src: media.blogDauHieuHam.src,
+    alt: media.blogDauHieuHam.alt,
+    width: media.blogDauHieuHam.width,
+    height: media.blogDauHieuHam.height,
+  },
   intro: [
     "Dấu hiệu hầm cầu đầy thường xuất hiện từ từ: bồn cầu thoát nước chậm, mùi hôi nhà vệ sinh kéo dài, nước thoát không ổn định. Một biểu hiện đơn lẻ chưa đủ để kết luận hầm đã đầy. Bài viết giúp bạn ghi nhận triệu chứng, phân biệt với nghẹt đường ống, và biết rủi ro nếu tự mở hầm.",
     "Môi Trường Xanh (MTX) thực hiện hút hầm cầu cho hộ gia đình, nhà trọ, cửa hàng và nhà hàng tại Biên Hòa, Đồng Nai. Kết luận tình trạng dựa trên khảo sát thực tế, không dựa trên một câu mô tả qua điện thoại.",
@@ -67,7 +74,7 @@ export const dauHieuHamCauDay: BlogPost = {
       level: 2,
       paragraphs: [
         "Nên liên hệ khi chậm + mùi kéo dài, khi có trào, khi nắp hầm ẩm, hoặc khi nhà trọ/cửa hàng dùng nhiều mà chưa hút từ lâu (thời gian “lâu” mỗi công trình khác nhau, không có mốc chung trên website).",
-        "MTX khảo sát, tư vấn hút hầm cầu Biên Hòa theo loại công trình và điều kiện tiếp cận, thống nhất lịch rồi thực hiện. Chi phí không niêm yết số; phụ thuộc tình trạng thực tế.",
+        "MTX khảo sát, tư vấn hút hầm cầu Biên Hòa theo loại công trình và điều kiện tiếp cận, thống nhất lịch rồi thực hiện. Chi phí phụ thuộc tình trạng thực tế, trao đổi khi khảo sát.",
       ],
     },
   ],

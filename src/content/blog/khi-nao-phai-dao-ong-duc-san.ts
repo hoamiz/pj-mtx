@@ -60,7 +60,7 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
       level: 2,
       paragraphs: [
         "Dọn đồ quanh vị trí dự kiến mở sàn, cho biết lớp gạch/bê tông, và nhà có đang ở hay không. Nước máy có thể phải khóa tạm khi làm đoạn ống.",
-        "Phạm vi đục, hướng hoàn thiện nền sau khi xong (nếu có) trao đổi trực tiếp. Website không niêm yết diện tích hay giá.",
+        "Phạm vi đục và hướng hoàn thiện nền sau khi xong (nếu có) trao đổi trực tiếp sau khi xem hiện trường.",
       ],
     },
     {

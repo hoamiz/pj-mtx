@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/content/blog/types";
+import { media } from "@/content/media";
 
 export const dauHieuCongThoatNuocBiNghet: BlogPost = {
   slug: "dau-hieu-cong-thoat-nuoc-bi-nghet",
@@ -11,6 +12,12 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
   description:
     "Nhận biết nước thoát chậm, mùi, tiếng kêu và trào ngược — và khi nào nên liên hệ MTX tại Biên Hòa.",
   datePublished: "2026-11-25",
+  cover: {
+    src: media.blogDauHieuNghet.src,
+    alt: media.blogDauHieuNghet.alt,
+    width: media.blogDauHieuNghet.width,
+    height: media.blogDauHieuNghet.height,
+  },
   intro: [
     "Cống thoát nước bị nghẹt thường không xảy ra trong một phút. Trước khi nước ứ đọng rõ, nhà thường đã có nước thoát chậm, mùi khó chịu hoặc tiếng kêu trong ống. Bài này giúp bạn nhận các dấu hiệu phổ biến, phân biệt nghẹt cục bộ với vấn đề nằm sâu hơn, và biết lúc nào nên liên hệ Môi Trường Xanh (MTX) để được tư vấn thông cống tại Biên Hòa.",
     "Một dấu hiệu đơn lẻ chưa đủ để khẳng định đường ống đã tắc hoàn toàn. Cùng triệu chứng có thể đến từ van, hầm, hoặc cách sử dụng. Mục tiêu là quan sát an toàn, ghi nhận vị trí, rồi quyết định bước tiếp theo — không tự đục ống hay đổ hóa chất mạnh.",
@@ -91,7 +98,7 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
       level: 2,
       paragraphs: [
         "Nên liên hệ khi nước đã trào, mùi kéo dài, thoát chậm ở nhiều vị trí, hoặc bạn đã kiểm tra lưới chắn mà tình trạng không cải thiện. MTX thực hiện dịch vụ thông cống nghẹt và thông đường ống thoát nước cho hộ gia đình, nhà trọ, cửa hàng và nhà hàng tại Biên Hòa, Đồng Nai.",
-        "Khi gọi hoặc nhắn Zalo, nói rõ loại nhà, triệu chứng, vị trí (bồn rửa, nhà tắm, cống sân) và đã tự kiểm tra gì. Nhân viên MTX khảo sát, tư vấn phương án rồi thực hiện theo lịch đã thống nhất. Chi phí theo tình trạng thực tế, không niêm yết số trên bài viết.",
+        "Khi gọi hoặc nhắn Zalo, nói rõ loại nhà, triệu chứng, vị trí (bồn rửa, nhà tắm, cống sân) và đã tự kiểm tra gì. Nhân viên MTX khảo sát, tư vấn phương án rồi thực hiện theo lịch đã thống nhất. Chi phí theo tình trạng thực tế khi liên hệ.",
       ],
     },
   ],
@@ -112,7 +119,10 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
         "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX để được tư vấn theo địa điểm và tình trạng thực tế.",
     },
   ],
-  relatedSlugs: ["nguyen-nhan-cong-thoat-nuoc-bi-nghet", "gia-thong-cong-hut-ham-cau"],
+  relatedSlugs: [
+    "nguyen-nhan-cong-thoat-nuoc-bi-nghet",
+    "meo-ve-sinh-bon-rua-khong-do-dau-mo",
+  ],
   serviceLinks: [
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
