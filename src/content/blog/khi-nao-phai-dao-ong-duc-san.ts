@@ -5,7 +5,8 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Khi nào phải đào ống hoặc đục sàn để xử lý thoát nước?",
-  seoTitle: "Khi nào đào ống, đục sàn thoát nước tại Biên Hòa",
+  seoTitle: "Khi nào đào ống, đục sàn – MTX Biên Hòa",
+  dateModified: "2026-12-16",
   metaDescription:
     "Đào ống hoặc đục sàn khi tắc không xử lý được từ miệng thoát, ống hỏng hoặc cần tiếp cận đoạn chôn. MTX khảo sát tại Biên Hòa, không đục mọi nhà.",
   description:
@@ -81,7 +82,7 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
     {
       question: "Đục xong MTX có lát gạch lại không?",
       answer:
-        "Phần hoàn thiện nền trao đổi khi khảo sát. Bài viết không cam kết lát lại mọi hiện trường.",
+        "Phần hoàn thiện nền trao đổi khi khảo sát, không mặc định lát lại mọi hiện trường.",
     },
     {
       question: "Làm ở Biên Hòa được không?",

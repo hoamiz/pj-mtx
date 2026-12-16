@@ -16,12 +16,27 @@ export function absoluteUrl(path: string): string | undefined {
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+export const defaultOgImage = {
+  url: "/opengraph-image",
+  width: 1200,
+  height: 630,
+  alt: `${siteConfig.shortName} – Thông cống và hút hầm cầu tại Biên Hòa`,
+} as const;
+
+export type OgImageInput = {
+  url: string;
+  width?: number;
+  height?: number;
+  alt?: string;
+};
+
 type PageMetadataInput = {
   title: string;
   description: string;
   path: string;
   absoluteTitle?: string;
   openGraphType?: "website" | "article";
+  images?: OgImageInput[];
 };
 
 export function pageMetadata({
@@ -30,9 +45,11 @@ export function pageMetadata({
   path,
   absoluteTitle,
   openGraphType = "website",
+  images,
 }: PageMetadataInput): Metadata {
   const canonical = absoluteUrl(path);
   const ogTitle = absoluteTitle ?? title;
+  const ogImages = images && images.length > 0 ? images : [defaultOgImage];
 
   return {
     title: absoluteTitle ? { absolute: absoluteTitle } : title,
@@ -45,11 +62,13 @@ export function pageMetadata({
       type: openGraphType,
       url: canonical,
       siteName: siteConfig.name,
+      images: ogImages,
     },
     twitter: {
       card: "summary_large_image",
       title: ogTitle,
       description,
+      images: ogImages.map((image) => image.url),
     },
   };
 }

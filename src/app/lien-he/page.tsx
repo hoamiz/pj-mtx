@@ -7,9 +7,10 @@ import { contactContent as content } from "@/content/contact";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Liên hệ",
+  title: "Liên hệ MTX – Thông cống, hút hầm cầu Biên Hòa",
   description: content.metaDescription,
   path: contactHref,
+  absoluteTitle: "Liên hệ MTX – Thông cống, hút hầm cầu Biên Hòa",
 });
 
 export default function ContactPage() {

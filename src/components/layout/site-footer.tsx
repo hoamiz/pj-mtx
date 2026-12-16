@@ -7,7 +7,6 @@ import {
   privacyHref,
   siteConfig,
 } from "@/config/site";
-import { postsHref } from "@/content/blog";
 
 export function SiteFooter() {
   return (
@@ -56,14 +55,6 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link
-                href={postsHref}
-                className="inline-flex min-h-11 items-center text-sm font-medium text-paper"
-              >
-                Blog
-              </Link>
-            </li>
             <li>
               <Link
                 href={privacyHref}

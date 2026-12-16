@@ -18,7 +18,7 @@ export const drainCleaningContent = {
       "Cống nghẹt.",
       "Đường ống thoát nước bị tắc hoặc nghẹt.",
     ],
-    note: "Hiện MTX tiếp nhận các nhu cầu trên. Các hạng mục khác chưa được xác nhận trên website này.",
+    note: "Hiện MTX tiếp nhận các nhu cầu trên. Các hạng mục khác chưa được xác nhận.",
   },
   equipment: {
     title: "Thiết bị",

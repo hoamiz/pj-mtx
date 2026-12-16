@@ -6,7 +6,8 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Dấu hiệu cống thoát nước bị nghẹt và khi nào cần xử lý?",
-  seoTitle: "Dấu hiệu cống thoát nước bị nghẹt tại Biên Hòa",
+  seoTitle: "Dấu hiệu nghẹt cống Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Dấu hiệu cống thoát nước bị nghẹt: nước thoát chậm, mùi, tiếng kêu, trào ngược. MTX tư vấn thông cống Biên Hòa theo tình trạng thực tế, không kết luận chỉ từ một triệu chứng.",
   description:
@@ -121,7 +122,7 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
   ],
   relatedSlugs: [
     "nguyen-nhan-cong-thoat-nuoc-bi-nghet",
-    "meo-ve-sinh-bon-rua-khong-do-dau-mo",
+    "cong-san-nghet-sau-mua",
   ],
   serviceLinks: [
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },

@@ -41,7 +41,18 @@ export async function generateMetadata({
     title: post.seoTitle,
     description: post.metaDescription,
     path: postPath(post.slug),
+    absoluteTitle: post.seoTitle,
     openGraphType: "article",
+    images: post.cover
+      ? [
+          {
+            url: post.cover.src,
+            width: post.cover.width,
+            height: post.cover.height,
+            alt: post.cover.alt,
+          },
+        ]
+      : undefined,
   });
 }
 
@@ -54,7 +65,9 @@ export default async function BlogPostPage({ params }: PostPageProps) {
   }
 
   const pageUrl = absoluteUrl(postPath(post.slug));
-  const ogImage = absoluteUrl("/opengraph-image");
+  const articleImage = post.cover
+    ? absoluteUrl(post.cover.src)
+    : absoluteUrl("/opengraph-image");
   const h2Sections = post.sections.filter((section) => section.level === 2);
   const relatedPosts = getPostsBySlugs(post.relatedSlugs);
 
@@ -64,6 +77,7 @@ export default async function BlogPostPage({ params }: PostPageProps) {
     headline: post.title,
     description: post.metaDescription,
     datePublished: post.datePublished,
+    dateModified: post.dateModified ?? post.datePublished,
     inLanguage: "vi",
     author: {
       "@type": "Organization",
@@ -74,7 +88,7 @@ export default async function BlogPostPage({ params }: PostPageProps) {
       name: siteConfig.name,
     },
     ...(pageUrl ? { mainEntityOfPage: pageUrl } : {}),
-    ...(ogImage ? { image: ogImage } : {}),
+    ...(articleImage ? { image: articleImage } : {}),
   };
 
   return (

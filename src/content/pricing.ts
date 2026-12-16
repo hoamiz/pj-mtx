@@ -1,9 +1,9 @@
 export const pricingContent = {
-  title: "Tư Vấn Chi Phí Thông Cống & Hút Hầm Cầu",
+  title: "Tư Vấn Giá Thông Cống & Hút Hầm Cầu Biên Hòa",
   metaDescription:
     "Chi phí thông cống và hút hầm cầu tại Biên Hòa phụ thuộc loại dịch vụ, tình trạng, vị trí, phương pháp và khối lượng công việc. Liên hệ MTX để được tư vấn và báo giá.",
   intro:
-    "MTX không công bố bảng giá cố định trên website. Chi phí được tư vấn theo tình trạng thực tế sau khi tiếp nhận nhu cầu.",
+    "Trang này hướng dẫn cách nhận báo giá. Chi phí được tư vấn theo tình trạng thực tế sau khi MTX nắm nhu cầu — không dùng một mức giá chung.",
   factors: {
     title: "Chi phí phụ thuộc những gì",
     items: [

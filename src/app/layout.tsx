@@ -6,7 +6,7 @@ import { FloatingActions } from "@/components/layout/floating-actions";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { hasAnalytics, siteConfig } from "@/config/site";
-import { getSiteUrl } from "@/lib/metadata";
+import { defaultOgImage, getSiteUrl } from "@/lib/metadata";
 import "./globals.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -32,11 +32,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: siteConfig.title,
     description: siteConfig.role,
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.role,
+    images: [defaultOgImage.url],
   },
 };
 

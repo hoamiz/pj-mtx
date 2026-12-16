@@ -6,7 +6,8 @@ export const dauHieuHamCauDay: BlogPost = {
   category: "septic",
   categoryLabel: "Hút hầm cầu",
   title: "Dấu hiệu hầm cầu đầy và những vấn đề cần lưu ý",
-  seoTitle: "Dấu hiệu hầm cầu đầy tại Biên Hòa — MTX",
+  seoTitle: "Dấu hiệu hầm cầu đầy Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Dấu hiệu hầm cầu đầy: bồn cầu thoát chậm, mùi hôi nhà vệ sinh, nước trào. Phân biệt với nghẹt ống. Không tự mở hầm. MTX tư vấn hút hầm cầu Biên Hòa theo khảo sát.",
   description:
@@ -73,7 +74,7 @@ export const dauHieuHamCauDay: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Nên liên hệ khi chậm + mùi kéo dài, khi có trào, khi nắp hầm ẩm, hoặc khi nhà trọ/cửa hàng dùng nhiều mà chưa hút từ lâu (thời gian “lâu” mỗi công trình khác nhau, không có mốc chung trên website).",
+        "Nên liên hệ khi chậm + mùi kéo dài, khi có trào, khi nắp hầm ẩm, hoặc khi nhà trọ/cửa hàng dùng nhiều mà chưa hút từ lâu (thời gian “lâu” mỗi công trình khác nhau, không có mốc tháng chung).",
         "MTX khảo sát, tư vấn hút hầm cầu Biên Hòa theo loại công trình và điều kiện tiếp cận, thống nhất lịch rồi thực hiện. Chi phí phụ thuộc tình trạng thực tế, trao đổi khi khảo sát.",
       ],
     },
@@ -95,7 +96,7 @@ export const dauHieuHamCauDay: BlogPost = {
         "Không nên. Rủi ro khí, trượt ngã và bẩn môi trường. Hãy mô tả dấu hiệu cho MTX và để khảo sát khi có mặt kỹ thuật.",
     },
   ],
-  relatedSlugs: ["khi-nao-can-hut-ham-cau", "gia-thong-cong-hut-ham-cau"],
+  relatedSlugs: ["khi-nao-can-hut-ham-cau", "mui-hoi-cong-nha-tam"],
   serviceLinks: [
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],

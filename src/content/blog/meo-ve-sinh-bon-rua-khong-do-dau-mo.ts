@@ -6,7 +6,8 @@ export const meoVeSinhBonRuaKhongDoDauMo: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Không đổ dầu mỡ xuống bồn rửa: mẹo hạn chế nghẹt cống bếp",
-  seoTitle: "Không đổ dầu mỡ xuống bồn rửa chén tại Biên Hòa",
+  seoTitle: "Không đổ dầu mỡ bồn rửa – MTX Biên Hòa",
+  dateModified: "2026-12-16",
   metaDescription:
     "Không đổ dầu mỡ xuống bồn rửa, dùng lưới chắn và gom cặn thức ăn để hạn chế nghẹt cống bếp. MTX tư vấn thông cống Biên Hòa khi thoát chậm không cải thiện.",
   description:
@@ -93,9 +94,9 @@ export const meoVeSinhBonRuaKhongDoDauMo: BlogPost = {
     },
   ],
   relatedSlugs: [
+    "khong-tu-thong-cong-bang-hoa-chat",
     "luoi-chan-toc-nha-tam-han-che-nghet-cong",
     "khong-xa-giay-uot-xuong-bon-cau",
-    "nguyen-nhan-cong-thoat-nuoc-bi-nghet",
   ],
   serviceLinks: [
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },

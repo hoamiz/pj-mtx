@@ -65,10 +65,16 @@ export default function PricingPage() {
             Xem thêm{" "}
             <Link href="/thong-cong-bien-hoa" className="font-semibold text-brand">
               dịch vụ thông cống
-            </Link>{" "}
-            và{" "}
+            </Link>,{" "}
             <Link href="/hut-ham-cau-bien-hoa" className="font-semibold text-brand">
               dịch vụ hút hầm cầu
+            </Link>
+            {" và "}
+            <Link
+              href="/blog/gia-thong-cong-hut-ham-cau"
+              className="font-semibold text-brand"
+            >
+              các yếu tố ảnh hưởng chi phí
             </Link>.
           </p>
           <div className="mt-8">

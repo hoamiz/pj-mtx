@@ -15,6 +15,7 @@ export const navItems = [
   { href: "/thong-cong-bien-hoa", label: "Thông cống" },
   { href: "/hut-ham-cau-bien-hoa", label: "Hút hầm cầu" },
   { href: "/bang-gia", label: "Bảng giá" },
+  { href: "/blog", label: "Blog" },
   { href: "/lien-he", label: "Liên hệ" },
 ] as const;
 

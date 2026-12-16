@@ -133,6 +133,7 @@ export default function DrainCleaningPage() {
           "thong-cong-bang-may-lo-xo",
           "khi-nao-phai-dao-ong-duc-san",
           "meo-ve-sinh-bon-rua-khong-do-dau-mo",
+          "khong-tu-thong-cong-bang-hoa-chat",
         ])}
       />
       <ContactBanner title={content.closing.title} body={content.closing.body} />

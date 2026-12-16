@@ -6,9 +6,10 @@ export const giaThongCongHutHamCau: BlogPost = {
   category: "pricing",
   categoryLabel: "Chi phí",
   title: "Giá thông cống và hút hầm cầu phụ thuộc vào những yếu tố nào?",
-  seoTitle: "Giá thông cống hút hầm cầu Biên Hòa — yếu tố tính chi phí",
+  seoTitle: "Yếu tố giá thông cống, hút hầm – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
-    "Giá thông cống hút hầm cầu phụ thuộc tình trạng, vị trí, phương pháp, khối lượng và tiếp cận. MTX báo giá sau khảo sát tại Biên Hòa, không niêm yết mức “từ…”.",
+    "Giá thông cống hút hầm cầu phụ thuộc tình trạng, vị trí, phương pháp, khối lượng và tiếp cận. MTX báo giá sau khảo sát tại Biên Hòa, không dùng mức “từ…” chung.",
   description:
     "Vì sao không có một mức giá cho mọi nhà, yếu tố ảnh hưởng chi phí, và câu hỏi nên làm rõ trước khi đồng ý.",
   datePublished: "2026-11-25",
@@ -20,7 +21,7 @@ export const giaThongCongHutHamCau: BlogPost = {
   },
   intro: [
     "Giá thông cống hút hầm cầu không thể gói trong một con số cho mọi trường hợp. Cùng nhu cầu “thông cống Biên Hòa” hay “báo giá hút hầm cầu”, khối lượng việc, vị trí ống hoặc hầm, và xe vào được hay không đều khác nhau. Bài này giải thích yếu tố ảnh hưởng chi phí để bạn hỏi đúng trước khi đồng ý sử dụng dịch vụ.",
-    "Môi Trường Xanh (MTX) tư vấn và báo giá theo tình trạng thực tế. Website không có bảng giá số, không có mức “từ … đồng”, không so sánh “rẻ nhất”.",
+    "Môi Trường Xanh (MTX) tư vấn và báo giá theo tình trạng thực tế, không dùng một mức giá chung hay so sánh “rẻ nhất”.",
   ],
   sections: [
     {
@@ -65,7 +66,7 @@ export const giaThongCongHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Hỏi phạm vi: thông điểm nào, hút hầm nào, có phát sinh nếu mở thêm điểm. Hỏi điều kiện mặt bằng: cần dọn gì, nắp hầm có cần lộ không. Hỏi cách chốt chi phí: sau khảo sát hay đã chốt trước khi làm. Hỏi bảo hành: áp dụng thế nào, không chấp nhận số tháng bịa trên mạng.",
-        "Liên hệ MTX, mô tả tình trạng, nhận tư vấn giá thông cống hút hầm cầu theo việc thực tế. Trang bảng giá trên site giải thích cách tư vấn, không phải bảng niêm yết.",
+        "Liên hệ MTX, mô tả tình trạng, nhận tư vấn giá thông cống hút hầm cầu theo việc thực tế. Trang tư vấn giá giải thích cách nhận báo giá; chi phí chốt theo nhà cụ thể.",
       ],
     },
     {

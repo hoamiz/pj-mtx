@@ -62,7 +62,7 @@ export function SiteHeader() {
           </span>
         </Link>
         <nav aria-label="Điều hướng chính" className="hidden md:block">
-          <NavLinks className="flex items-center gap-6" />
+          <NavLinks className="flex items-center gap-4 lg:gap-6" />
         </nav>
         <div className="hidden md:block">
           <Button

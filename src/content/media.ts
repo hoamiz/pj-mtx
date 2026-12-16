@@ -77,6 +77,24 @@ export const media = {
     width: 1152,
     height: 864,
   },
+  blogCongSan: {
+    src: "/images/blog-cong-san.jpg",
+    alt: "Ảnh minh họa cống sân đọng nước sau mưa, không phải ảnh công trình MTX.",
+    width: 1152,
+    height: 864,
+  },
+  blogMuiHoiTam: {
+    src: "/images/blog-mui-hoi-tam.jpg",
+    alt: "Ảnh minh họa phễu thu sàn nhà tắm, không phải ảnh công trình MTX.",
+    width: 1152,
+    height: 864,
+  },
+  blogKhongHoaChat: {
+    src: "/images/blog-khong-hoa-chat.jpg",
+    alt: "Ảnh minh họa chai dung dịch để cạnh bồn rửa, không phải ảnh công trình MTX.",
+    width: 1152,
+    height: 864,
+  },
   septic: {
     src: "/images/work-hut-ham-cau-ong.jpg",
     alt: "Đưa ống hút vào hầm cầu tại hiện trường.",

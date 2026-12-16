@@ -126,6 +126,7 @@ export default function SepticPumpingPage() {
           "dau-hieu-ham-cau-day",
           "hut-ham-cau-tai-hien-truong",
           "khi-nao-can-hut-ham-cau",
+          "mui-hoi-cong-nha-tam",
         ])}
       />
       <ContactBanner title={content.closing.title} body={content.closing.body} />

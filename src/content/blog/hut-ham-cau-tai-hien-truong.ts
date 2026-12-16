@@ -6,7 +6,8 @@ export const hutHamCauTaiHienTruong: BlogPost = {
   category: "septic",
   categoryLabel: "Hút hầm cầu",
   title: "Hút hầm cầu tại hiện trường: xe, ống và điều kiện tiếp cận",
-  seoTitle: "Hút hầm cầu tại hiện trường Biên Hòa",
+  seoTitle: "Hút hầm cầu hiện trường Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Hút hầm cầu cần xe bồn, ống xuống nắp hầm và lối tiếp cận. MTX khảo sát tại Biên Hòa, không cam kết hút mọi hẻm hay “hút sạch 100%”.",
   description:
@@ -86,7 +87,7 @@ export const hutHamCauTaiHienTruong: BlogPost = {
     {
       question: "MTX hút hầm ở đâu?",
       answer:
-        "Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX trên website.",
+        "Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
     },
   ],
   relatedSlugs: ["dau-hieu-ham-cau-day", "khi-nao-can-hut-ham-cau"],

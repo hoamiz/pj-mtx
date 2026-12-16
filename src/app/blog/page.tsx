@@ -11,10 +11,11 @@ import {
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Blog thông cống và hút hầm cầu Biên Hòa",
+  title: "Blog thông cống, hút hầm cầu Biên Hòa",
   description:
-    "Bài viết của Môi Trường Xanh (MTX) về dấu hiệu nghẹt cống, mẹo vệ sinh hạn chế tắc ống, hầm đầy, khi nào hút hầm và chi phí tại Biên Hòa, Đồng Nai.",
+    "Bài viết của Môi Trường Xanh (MTX) về dấu hiệu nghẹt cống, mẹo hạn chế tắc ống, cống sân sau mưa, mùi nhà tắm, hầm đầy và chi phí tại Biên Hòa, Đồng Nai.",
   path: postsHref,
+  absoluteTitle: "Blog thông cống, hút hầm cầu – MTX Biên Hòa",
 });
 
 export default function BlogIndexPage() {
@@ -32,8 +33,7 @@ export default function BlogIndexPage() {
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
           Môi Trường Xanh (MTX) chia sẻ hướng dẫn nhận biết sự cố, hạn chế tái
-          nghẹt và cách liên hệ để được tư vấn tại Biên Hòa, Đồng Nai. Không phải
-          bảng giá số và không phải trang theo phường.
+          nghẹt và cách liên hệ để được tư vấn tại Biên Hòa, Đồng Nai.
         </p>
         <div className="mt-10 space-y-12">
           {blogCategories.map((category) => {

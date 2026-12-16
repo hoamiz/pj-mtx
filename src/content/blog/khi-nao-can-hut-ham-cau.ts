@@ -6,7 +6,8 @@ export const khiNaoCanHutHamCau: BlogPost = {
   category: "septic",
   categoryLabel: "Hút hầm cầu",
   title: "Khi nào cần hút hầm cầu? Những điều nên kiểm tra trước khi liên hệ",
-  seoTitle: "Khi nào cần hút hầm cầu tại Biên Hòa — MTX",
+  seoTitle: "Khi nào hút hầm cầu Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Khi nào cần hút hầm cầu: dấu hiệu, tần suất theo loại nhà, thông tin cần chuẩn bị, hẻm nhỏ. MTX tư vấn dịch vụ hút hầm cầu Biên Hòa và hỗ trợ sắp xếp lịch.",
   description:
@@ -20,7 +21,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
   },
   intro: [
     "Khi nào cần hút hầm cầu phụ thuộc tình trạng thực tế, không phụ thuộc một mốc tháng cố định cho mọi nhà. Hộ gia đình ít người khác nhà trọ; mặt tiền khác hẻm sâu. Bài này giúp bạn kiểm tra dấu hiệu, hiểu vì sao không nên áp một chu kỳ chung, và chuẩn bị thông tin trước khi liên hệ Môi Trường Xanh (MTX).",
-    "Đây là nội dung informational kết hợp commercial investigation: bạn tự quan sát được phần an toàn, còn kết luận hút hay chưa hút thuộc khảo sát. MTX thực hiện hút hầm cầu tại Biên Hòa, Đồng Nai; không cam kết thời gian có mặt cố định trên website.",
+    "Bạn có thể tự quan sát phần an toàn; kết luận có cần hút hay chưa thuộc khảo sát. MTX thực hiện hút hầm cầu tại Biên Hòa, Đồng Nai; không cam kết giờ có mặt cố định.",
   ],
   sections: [
     {
@@ -47,7 +48,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Một con số “mỗi X tháng” trên mạng thường là quy ước chung, không khớp hầm và mức dùng thực tế. Đưa mốc cứng dễ hút sớm không cần hoặc chờ quá lâu đến lúc trào.",
-        "MTX không niêm yết chu kỳ hút bắt buộc. Thời điểm phù hợp là khi có dấu hiệu, khi công trình dùng nhiều, hoặc khi bạn muốn kiểm tra trước mùa sử dụng cao — vẫn qua tư vấn, không tự động gắn hạn trên website.",
+        "MTX không niêm yết chu kỳ hút bắt buộc. Thời điểm phù hợp là khi có dấu hiệu, khi công trình dùng nhiều, hoặc khi bạn muốn kiểm tra trước mùa sử dụng cao — vẫn qua tư vấn, không áp một mốc tháng chung cho mọi nhà.",
       ],
     },
     {
@@ -79,7 +80,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
       heading: "Cách liên hệ MTX để tư vấn và sắp xếp lịch",
       level: 2,
       paragraphs: [
-        "Liên hệ Zalo hoặc điện thoại MTX trên website. Nêu các mục đã chuẩn bị. MTX khảo sát khi cần, tư vấn dịch vụ hút hầm cầu Biên Hòa, thống nhất lịch rồi thực hiện.",
+        "Liên hệ Zalo hoặc điện thoại MTX. Nêu các mục đã chuẩn bị. MTX khảo sát khi cần, tư vấn dịch vụ hút hầm cầu Biên Hòa, thống nhất lịch rồi thực hiện.",
         "Nếu đổi giờ, báo sớm. Thanh toán và điều kiện bảo hành (nếu áp dụng) trao đổi trực tiếp khi liên hệ.",
       ],
     },

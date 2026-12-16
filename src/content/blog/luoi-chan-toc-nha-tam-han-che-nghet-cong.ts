@@ -6,7 +6,8 @@ export const luoiChanTocNhaTamHanCheNghetCong: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Lưới chắn tóc nhà tắm giúp hạn chế nghẹt cống như thế nào?",
-  seoTitle: "Lưới chắn tóc nhà tắm hạn chế nghẹt cống tại Biên Hòa",
+  seoTitle: "Lưới chắn tóc nhà tắm – MTX Biên Hòa",
+  dateModified: "2026-12-16",
   metaDescription:
     "Lưới chắn tóc nhà tắm, vệ sinh phễu thu và không chọc que sắc giúp hạn chế nghẹt cống. MTX tư vấn thông đường ống thoát nước tại Biên Hòa khi sàn ứ nước.",
   description:
@@ -89,11 +90,11 @@ export const luoiChanTocNhaTamHanCheNghetCong: BlogPost = {
     {
       question: "MTX nhận thông cống nhà tắm ở đâu?",
       answer:
-        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại trên website.",
+        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
     },
   ],
   relatedSlugs: [
-    "meo-ve-sinh-bon-rua-khong-do-dau-mo",
+    "mui-hoi-cong-nha-tam",
     "khong-xa-giay-uot-xuong-bon-cau",
     "dau-hieu-cong-thoat-nuoc-bi-nghet",
   ],

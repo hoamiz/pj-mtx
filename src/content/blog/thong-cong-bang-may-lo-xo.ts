@@ -6,7 +6,8 @@ export const thongCongBangMayLoXo: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Thông cống bằng máy lò xo: khi nào dùng và giới hạn của phương pháp",
-  seoTitle: "Thông cống bằng máy lò xo tại Biên Hòa",
+  seoTitle: "Thông cống máy lò xo Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Máy lò xo dùng để thông cống nghẹt, phễu sàn bếp và bồn cầu khi tắc cục bộ. MTX khảo sát tại Biên Hòa trước khi chọn cách làm, không cam kết thông mọi nhà.",
   description:
@@ -69,7 +70,7 @@ export const thongCongBangMayLoXo: BlogPost = {
       heading: "Sau khi thông xong cần theo dõi gì",
       level: 2,
       paragraphs: [
-        "Theo dõi nước thoát vài lần dùng tiếp theo. Nếu chậm lại ngay, có thể còn cặn hoặc nguyên nhân khác (dầu mỡ, hầm). MTX trao đổi bước tiếp khi khảo sát lại, không ghi “bảo hành trọn đời” trên website.",
+        "Theo dõi nước thoát vài lần dùng tiếp theo. Nếu chậm lại ngay, có thể còn cặn hoặc nguyên nhân khác (dầu mỡ, hầm). MTX trao đổi bước tiếp khi khảo sát lại; điều kiện bảo hành (nếu áp dụng) trao đổi khi liên hệ.",
       ],
     },
   ],
@@ -87,7 +88,7 @@ export const thongCongBangMayLoXo: BlogPost = {
     {
       question: "MTX nhận thông cống máy lò xo ở đâu?",
       answer:
-        "Tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX trên website.",
+        "Tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
     },
   ],
   relatedSlugs: [

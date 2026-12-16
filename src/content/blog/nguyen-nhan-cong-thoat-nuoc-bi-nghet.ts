@@ -6,7 +6,8 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Nguyên nhân gây nghẹt cống thoát nước và cách hạn chế tái diễn",
-  seoTitle: "Nguyên nhân nghẹt cống và hạn chế tắc ống tại Biên Hòa",
+  seoTitle: "Nguyên nhân nghẹt cống Biên Hòa – MTX",
+  dateModified: "2026-12-16",
   metaDescription:
     "Nguyên nhân nghẹt cống: tóc, dầu mỡ, cặn, ống xuống cấp. Cách hạn chế tái diễn an toàn và khi nào liên hệ MTX thông đường ống thoát nước Biên Hòa.",
   description:
@@ -96,7 +97,7 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
       level: 2,
       paragraphs: [
         "Liên hệ khi tắc lặp lại, trào, nhiều điểm cùng chậm, hoặc bạn không muốn tự đưa dụng cụ vào ống. MTX thực hiện thông cống và thông đường ống thoát nước tại Biên Hòa; khảo sát, tư vấn phương án và chi phí theo việc thực tế, rồi làm theo lịch đã thống nhất.",
-        "Chuẩn bị: loại công trình, vị trí nghi ngờ, đã tự làm gì, hóa chất đã dùng hay chưa. Liên hệ bằng Zalo hoặc điện thoại MTX trên website.",
+        "Chuẩn bị: loại công trình, vị trí nghi ngờ, đã tự làm gì, hóa chất đã dùng hay chưa. Liên hệ bằng Zalo hoặc điện thoại MTX.",
       ],
     },
   ],
@@ -119,7 +120,7 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
   ],
   relatedSlugs: [
     "dau-hieu-cong-thoat-nuoc-bi-nghet",
-    "luoi-chan-toc-nha-tam-han-che-nghet-cong",
+    "khong-tu-thong-cong-bang-hoa-chat",
   ],
   serviceLinks: [
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },

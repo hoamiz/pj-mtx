@@ -6,7 +6,8 @@ export const khongXaGiayUotXuongBonCau: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Không xả giấy ướt xuống bồn cầu để hạn chế nghẹt",
-  seoTitle: "Không xả giấy ướt xuống bồn cầu, hạn chế nghẹt tại Biên Hòa",
+  seoTitle: "Không xả giấy ướt bồn cầu – MTX Biên Hòa",
+  dateModified: "2026-12-16",
   metaDescription:
     "Không xả giấy ướt, tăm hay băng vệ sinh xuống bồn cầu để hạn chế nghẹt ống. MTX tư vấn thông cống Biên Hòa khi bồn cầu ục, thoát chậm hoặc trào.",
   description:
@@ -89,7 +90,7 @@ export const khongXaGiayUotXuongBonCau: BlogPost = {
     {
       question: "MTX thông bồn cầu nghẹt ở đâu?",
       answer:
-        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại trên website.",
+        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
     },
   ],
   relatedSlugs: [

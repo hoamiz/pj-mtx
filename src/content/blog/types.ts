@@ -34,6 +34,7 @@ export type BlogPost = {
   metaDescription: string;
   description: string;
   datePublished: string;
+  dateModified?: string;
   cover?: BlogImage;
   images?: BlogImage[];
   intro: string[];
