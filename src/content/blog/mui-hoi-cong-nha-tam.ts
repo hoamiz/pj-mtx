@@ -9,9 +9,9 @@ export const muiHoiCongNhaTam: BlogPost = {
   seoTitle: "Mùi hôi cống nhà tắm – MTX Biên Hòa",
   dateModified: "2026-12-16",
   metaDescription:
-    "Mùi hôi miệng thoát nhà tắm có thể do siphon khô, tóc bẩn hoặc hầm đầy. Cách phân biệt an toàn và khi nào liên hệ MTX tại Biên Hòa.",
+    "Mùi hôi nhà tắm có thể do phễu bẩn, ống chữ U khô hoặc hầm đầy. Cách thử an toàn tại nhà và lúc nào nên gọi thợ, không tự mở hầm.",
   description:
-    "Vì sao nhà tắm có mùi cống, việc nhà nên làm, và khi nào liên hệ MTX chứ không tự mở hầm.",
+    "Vì sao nhà tắm có mùi cống, việc nên làm trước, và khi nào đừng tự mở nắp hầm.",
   datePublished: "2026-12-16",
   cover: {
     src: media.blogMuiHoiTam.src,
@@ -20,8 +20,8 @@ export const muiHoiCongNhaTam: BlogPost = {
     height: media.blogMuiHoiTam.height,
   },
   intro: [
-    "Mùi hôi cống nhà tắm không phải lúc nào cũng là hầm cầu đầy. Siphon (ống chữ U) khô, lưới tóc bẩn, hoặc tắc cục bộ ở phễu sàn đều có thể bốc mùi. Bài này giúp hộ gia đình và nhà trọ tại Biên Hòa, Đồng Nai phân biệt hướng xử lý trước khi liên hệ.",
-    "Không tự mở nắp hầm, không đổ hóa chất mạnh. Nếu mùi kéo dài kèm bồn cầu chậm hoặc nước trào, Môi Trường Xanh (MTX) tư vấn theo khảo sát: thông đường ống hoặc hút hầm khi đúng việc.",
+    "Lau sàn xong nhà tắm vẫn thoảng mùi cống. Nhiều người nghĩ ngay đến hầm đầy, nhưng phễu tóc bẩn hay ống chữ U dưới sàn bị khô cũng bốc mùi. Phân biệt được thì biết việc nào làm tại nhà, việc nào cần xem tận nơi.",
+    "Đừng mở nắp hầm, đừng đổ hóa chất mạnh. Mùi kéo dài kèm bồn cầu chậm hoặc nước trào thì nên mô tả hết triệu chứng khi liên hệ, để chọn đúng hướng: thông ống hay hút hầm.",
   ],
   sections: [
     {
@@ -29,8 +29,8 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Ba nguồn mùi thường gặp ở nhà tắm",
       level: 2,
       paragraphs: [
-        "Miệng phễu bẩn: tóc, xà phòng, nước đọng trên lưới. Mùi gần sàn, giảm sau khi rửa lưới. Siphon khô: nhà tắm ít dùng, nước trong ống chữ U bốc hơi, khí ống lên. Xả nước vào phễu vài lần có thể giảm.",
-        "Hầm đầy hoặc tắc ống sâu: mùi kéo dài, bồn cầu ục, nước thoát chậm nhiều chỗ, có khi trào. Một mình mùi nhà tắm chưa đủ kết luận hầm. Ghi nhận thêm triệu chứng trước khi gọi.",
+        "Phễu bẩn: tóc, xà phòng, nước đọng trên lưới. Mùi sát sàn, thường giảm sau khi rửa lưới. Ống chữ U (siphon) khô: phòng ít tắm, nước trong ống bốc hơi, khí từ đường ống lên. Xả vòi vào phễu vài lần đôi khi hết.",
+        "Hầm gần đầy hoặc tắc sâu hơn: mùi cả ngày, bồn cầu ục, nhiều chỗ thoát chậm, có khi trào. Chỉ một mình mùi nhà tắm chưa đủ để kết luận hầm. Ghi thêm bồn cầu và sàn ướt hay không.",
       ],
     },
     {
@@ -38,14 +38,14 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Việc nhà làm được một cách an toàn",
       level: 2,
       paragraphs: [
-        "Nhấc lưới chắn, lấy tóc, rửa phễu bằng nước. Xả vòi vào miệng thoát để siphon có nước. Mở cửa cho thoáng. Không chọc que sắc, không đổ nước sôi hay hóa chất thông cống.",
-        "Nếu nhà tắm lâu không dùng (phòng khách thuê trống), xả nước định kỳ để siphon không khô. Việc này không thay thông ống đã tắc.",
+        "Nhấc lưới, lấy tóc, rửa phễu bằng nước máy. Xả vòi vào miệng thoát cho ống chữ U có nước. Mở cửa cho thoáng. Không chọc que sắc, không đổ nước sôi hay chai thông cống.",
+        "Phòng tắm ít dùng — phòng khách thuê trống — cứ vài ngày xả nước vào phễu cho siphon khỏi khô. Cách này không thông được ống đã tắc.",
       ],
       bullets: [
-        "Rửa lưới và miệng phễu; bỏ tóc vào rác, không xả bồn cầu.",
+        "Rửa lưới và miệng phễu; tóc bỏ thùng rác, đừng xả bồn cầu.",
         "Xả nước vào phễu nếu phòng ít dùng.",
         "Không mở nắp hầm, không đổ hóa chất.",
-        "Mùi vẫn nặng sau khi lưới sạch: liên hệ MTX.",
+        "Mùi vẫn nặng sau khi lưới sạch: nên nhờ xem hiện trường.",
       ],
     },
     {
@@ -53,8 +53,8 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Khi nào nên nghĩ đến hầm đầy chứ không chỉ phễu",
       level: 2,
       paragraphs: [
-        "Bồn cầu thoát chậm, ục khi tắm, nước đục dâng phễu, mùi cả nhà vệ sinh chứ không chỉ sát sàn. Nhà trọ nhiều phòng cùng mùi. Những dấu hiệu này cần khảo sát hút hầm hoặc thông ống, không tự kết luận qua điện thoại.",
-        "MTX không khẳng định “mùi nhà tắm là hầm đầy”. Phân biệt trên hiện trường. Có bài riêng về dấu hiệu hầm cầu đầy nếu bạn đang theo dõi bồn cầu.",
+        "Bồn cầu xuống chậm, ục khi tắm, nước đục dâng phễu, mùi cả nhà vệ sinh chứ không chỉ sát sàn. Nhà trọ nhiều phòng cùng mùi. Lúc đó cần xem hầm hoặc ống chung, không kết luận qua một tin nhắn.",
+        "Mùi nhà tắm không đương nhiên là hầm đầy. Có bài riêng về dấu hiệu hầm nếu bạn đang để ý bồn cầu.",
       ],
     },
     {
@@ -62,8 +62,8 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Giới hạn của việc tự làm",
       level: 2,
       paragraphs: [
-        "Rửa lưới và xả siphon chỉ xử lý mùi nông. Ống ngang bẩn, thông hơi kém, hoặc hầm gần đầy không hết vì rửa phễu. Tự khoan, tự đục sàn vì mùi là rủi ro không cần thiết.",
-        "MTX không cam kết “thông là hết mùi”. Nguồn mùi có thể từ hầm, ống, hoặc thói quen. Nói rõ khi khảo sát.",
+        "Rửa lưới và xả nước chỉ đỡ mùi nông. Ống ngang bẩn, thông hơi kém, hoặc hầm gần đầy thì rửa phễu không hết. Đừng khoan hay đục sàn vì mùi.",
+        "Thông ống xong cũng không phải lúc nào hết mùi. Nguồn có thể từ hầm, từ ống, hoặc từ thói quen dùng phòng.",
       ],
     },
     {
@@ -71,8 +71,7 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Liên hệ khi mùi kéo dài sau khi vệ sinh lưới, khi kèm thoát chậm hoặc trào, hoặc khi nghi hầm. MTX tiếp nhận thông cống và hút hầm cầu tại Biên Hòa; chọn việc sau khảo sát.",
-        "Mô tả: mùi chỉ nhà tắm hay cả nhà, lưới đã rửa chưa, bồn cầu có chậm không. Chi phí MTX tư vấn theo tình trạng thực tế khi liên hệ.",
+        "Lưới đã sạch mà mùi vẫn nặng, hoặc kèm thoát chậm, trào, thì việc nhà ở phễu đã hết. MTX thông cống hoặc hút hầm tại Biên Hòa tùy nguồn mùi — chốt sau khi xem hiện trường, không đoán từ một mình mùi nhà tắm.",
       ],
     },
   ],
@@ -80,17 +79,17 @@ export const muiHoiCongNhaTam: BlogPost = {
     {
       question: "Xả nước vào phễu hết mùi luôn không?",
       answer:
-        "Có thể giảm nếu siphon khô. Không hết nếu tóc bẩn, tắc ống hoặc hầm đầy. Thử xả nước là bước nhẹ, không thay khảo sát.",
+        "Có thể giảm nếu ống chữ U đang khô. Tóc bẩn, tắc ống hoặc hầm đầy thì không hết. Xả nước là bước thử nhẹ, không thay việc xem hiện trường.",
     },
     {
       question: "Mùi hôi nhà tắm có phải lúc nào cũng hút hầm?",
       answer:
-        "Không. Nhiều trường hợp chỉ vệ sinh phễu hoặc thông đoạn ống nông. Hút hầm khi khảo sát cho thấy hầm đúng việc.",
+        "Không. Nhiều nhà chỉ cần vệ sinh phễu hoặc thông đoạn ống nông. Hút hầm khi xem nhà cho thấy hầm đúng là nguồn.",
     },
     {
-      question: "MTX nhận xử lý mùi cống nhà tắm ở đâu?",
+      question: "Mùi chỉ lúc tắm xong rồi hết thì sao?",
       answer:
-        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
+        "Thường nghiêng về phễu hoặc ống nông hơn là hầm đầy. Rửa lưới, xả nước vào phễu, theo dõi vài ngày. Kéo dài cả ngày hoặc kèm bồn cầu chậm thì nên mô tả đủ khi liên hệ.",
     },
   ],
   relatedSlugs: [
@@ -103,7 +102,7 @@ export const muiHoiCongNhaTam: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Nếu mùi hôi nhà tắm vẫn kéo dài sau khi rửa lưới và xả nước vào phễu, liên hệ MTX qua Zalo hoặc điện thoại để được tư vấn tại Biên Hòa.",
+    title: "Phân biệt nguồn mùi",
+    body: "Rửa lưới, xả nước vào phễu nếu phòng ít dùng. Mùi sát sàn khác mùi cả toilet kèm bồn cầu chậm. Đừng mở nắp hầm vì một mình mùi nhà tắm.",
   },
 };

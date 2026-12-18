@@ -9,9 +9,9 @@ export const hutHamCauTaiHienTruong: BlogPost = {
   seoTitle: "Hút hầm cầu hiện trường Biên Hòa – MTX",
   dateModified: "2026-12-16",
   metaDescription:
-    "Hút hầm cầu cần xe bồn, ống xuống nắp hầm và lối tiếp cận. MTX khảo sát tại Biên Hòa, không cam kết hút mọi hẻm hay “hút sạch 100%”.",
+    "Xe bồn đứng gần nhất có thể, ống kéo tới nắp hầm. Hẻm, sân chung, giờ ra vào ảnh hưởng việc hút thế nào — không cam kết hút mọi hẻm hay sạch 100%.",
   description:
-    "Xe bồn, ống hút, sân chung cư hoặc nhà phố — những gì ảnh hưởng việc hút hầm thực tế.",
+    "Xe bồn, ống hút, sân nhà phố hay khu dân cư — những gì ảnh hưởng việc hút thực tế.",
   datePublished: "2026-12-02",
   cover: {
     src: media.septic.src,
@@ -34,8 +34,8 @@ export const hutHamCauTaiHienTruong: BlogPost = {
     },
   ],
   intro: [
-    "Hút hầm cầu tại hiện trường phụ thuộc nắp hầm ở đâu, xe vào được không, và ống có đủ để tới nắp. Ảnh trong bài là việc MTX đã thực hiện: đưa ống xuống hầm, xe bồn, sân khu dân cư — không gắn tên tòa nhà hay phường.",
-    "MTX không cam kết “hút sạch 100%” hay vào được mọi hẻm trước khi xem mặt bằng. Khảo sát và thống nhất lịch trước khi hút.",
+    "Hút hầm không chỉ là “xe tới là hút”. Nắp ở sân hay trong WC, xe đỗ được chỗ nào, ống có tới nắp hay không — ba thứ đó quyết định cách làm. Ảnh trong bài là việc MTX đã làm: đưa ống xuống hầm, xe bồn, sân khu dân cư, không gắn tên tòa hay phường.",
+    "Không cam kết hút sạch 100% hay vào được mọi hẻm trước khi xem mặt bằng. Khảo sát và thống nhất lịch trước khi hút.",
   ],
   sections: [
     {
@@ -43,8 +43,8 @@ export const hutHamCauTaiHienTruong: BlogPost = {
       heading: "Xe bồn và ống hút",
       level: 2,
       paragraphs: [
-        "Xe bồn đứng gần nhất có thể; ống nối từ xe xuống nắp hầm. Hẻm hẹp hoặc sân trong có thể phải kéo ống dài hơn. Độ dài ống và chỗ đỗ xe quyết định có làm được trong một lần hay không.",
-        "Nắp hầm cần mở được, không bị đổ bê tông kín nếu chưa xác định vị trí. Nhà nên chỉ giúp MTX vị trí nắp đã biết.",
+        "Xe đứng gần nhất có thể; ống nối từ xe xuống nắp. Hẻm hẹp hoặc sân trong phải kéo ống dài hơn. Chỗ đỗ và độ dài ống quyết định có làm được trong một lần hay không.",
+        "Nắp cần mở được. Đã đổ bê tông kín mà chưa biết vị trí thì phải xác định nắp trước. Nhà chỉ giúp vị trí nắp đã biết — không tự đục nắp.",
       ],
     },
     {
@@ -52,8 +52,8 @@ export const hutHamCauTaiHienTruong: BlogPost = {
       heading: "Điều kiện tiếp cận cần nói trước",
       level: 2,
       paragraphs: [
-        "Hẻm xe hơi, xe máy, sân chung, tầng hầm, giờ ra vào — mô tả ngắn khi liên hệ. Ảnh lối vào (không cần hiện mặt người) giúp MTX ước lượng ống, không thay khảo sát.",
-        "Giờ cấm xe hoặc ban quản lý sân chung cần nhà trao đổi trước. MTX không tự xin giấy ra vào hộ dân.",
+        "Hẻm xe hơi hay xe máy, sân chung, tầng hầm, giờ ra vào — nói ngắn khi liên hệ. Ảnh lối vào (không cần mặt người) giúp ước lượng ống, không thay khảo sát.",
+        "Giờ cấm xe, ban quản lý sân chung: nhà trao đổi trước. MTX không tự xin giấy ra vào hộ dân.",
       ],
     },
     {
@@ -61,7 +61,7 @@ export const hutHamCauTaiHienTruong: BlogPost = {
       heading: "Trong lúc hút",
       level: 2,
       paragraphs: [
-        "Người nhà tránh đứng sát miệng hầm. Việc hút có mùi; mở thoáng nếu được. Thời gian tùy dung tích và tình trạng bùn, không có mốc “15 phút xong” cho mọi hầm.",
+        "Tránh đứng sát miệng hầm. Có mùi; mở thoáng nếu được. Thời gian tùy dung tích và bùn, không có mốc “bao nhiêu phút xong” cho mọi hầm.",
       ],
     },
     {
@@ -69,7 +69,7 @@ export const hutHamCauTaiHienTruong: BlogPost = {
       heading: "Sau khi hút",
       level: 2,
       paragraphs: [
-        "Đậy nắp, dọn ống, kiểm tra nước thoát liên quan nếu nhà đang trào. Dấu hiệu đầy lại sớm cần xem thêm ống hoặc thói quen xả — MTX tư vấn khi khảo sát, không in lịch hút cố định.",
+        "Đậy nắp, dọn ống. Nhà đang trào thì kiểm tra nước thoát liên quan. Đầy lại sớm cần xem thêm ống hoặc thói quen xả — tư vấn khi khảo sát, không in lịch hút cố định.",
       ],
     },
   ],
@@ -77,17 +77,17 @@ export const hutHamCauTaiHienTruong: BlogPost = {
     {
       question: "Hẻm nhỏ có hút được không?",
       answer:
-        "Tùy chỗ đỗ xe và chiều dài ống tới nắp hầm. Cần mô tả hẻm; MTX không cam kết trước khi xem thực tế.",
+        "Tùy chỗ đỗ xe và chiều dài ống tới nắp. Mô tả hẻm; không cam kết trước khi xem thực tế.",
     },
     {
       question: "Hút xong có hết mùi ngay không?",
       answer:
-        "Mùi thường giảm khi hầm không còn đầy, nhưng không phải mọi mùi nguồn từ hầm. MTX không cam kết hết mùi 100%.",
+        "Mùi thường giảm khi hầm không còn đầy. Không phải mọi mùi đều từ hầm. Không cam kết hết mùi 100%.",
     },
     {
-      question: "MTX hút hầm ở đâu?",
+      question: "Nhà cần dọn sân thế nào trước khi xe tới?",
       answer:
-        "Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
+        "Dọn lối từ chỗ xe có thể đỗ tới nắp hầm: xe máy, chậu cây, đồ chắn ống. Không cần dọn cả nhà. Nắp hầm lộ được, không bị bịt kín.",
     },
   ],
   relatedSlugs: ["dau-hieu-ham-cau-day", "khi-nao-can-hut-ham-cau"],
@@ -95,7 +95,7 @@ export const hutHamCauTaiHienTruong: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Nêu vị trí nắp hầm và lối xe, rồi liên hệ MTX qua Zalo hoặc điện thoại để được tư vấn hút hầm cầu tại Biên Hòa.",
+    title: "Điều kiện hút tại hiện trường",
+    body: "Xe đứng gần nhất có thể, ống kéo tới nắp. Hẻm hẹp, sân chung hay nắp trong WC đổi cách làm. Chưa xác định nắp, hoặc ống không tới, thì chưa hút được trong lần đó.",
   },
 };

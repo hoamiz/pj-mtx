@@ -9,9 +9,9 @@ export const giaThongCongHutHamCau: BlogPost = {
   seoTitle: "Yếu tố giá thông cống, hút hầm – MTX",
   dateModified: "2026-12-16",
   metaDescription:
-    "Giá thông cống hút hầm cầu phụ thuộc tình trạng, vị trí, phương pháp, khối lượng và tiếp cận. MTX báo giá sau khảo sát tại Biên Hòa, không dùng mức “từ…” chung.",
+    "Cùng nhu cầu thông cống hay hút hầm, chi phí vẫn khác nhau vì tình trạng, vị trí, cách làm và xe vào được không. MTX báo giá sau khảo sát, không dùng mức “từ…”.",
   description:
-    "Vì sao không có một mức giá cho mọi nhà, yếu tố ảnh hưởng chi phí, và câu hỏi nên làm rõ trước khi đồng ý.",
+    "Vì sao không có một mức giá cho mọi nhà, yếu tố ảnh hưởng chi phí, và câu hỏi nên hỏi trước khi đồng ý.",
   datePublished: "2026-11-25",
   cover: {
     src: media.blogGiaChiPhi.src,
@@ -20,8 +20,8 @@ export const giaThongCongHutHamCau: BlogPost = {
     height: media.blogGiaChiPhi.height,
   },
   intro: [
-    "Giá thông cống hút hầm cầu không thể gói trong một con số cho mọi trường hợp. Cùng nhu cầu “thông cống Biên Hòa” hay “báo giá hút hầm cầu”, khối lượng việc, vị trí ống hoặc hầm, và xe vào được hay không đều khác nhau. Bài này giải thích yếu tố ảnh hưởng chi phí để bạn hỏi đúng trước khi đồng ý sử dụng dịch vụ.",
-    "Môi Trường Xanh (MTX) tư vấn và báo giá theo tình trạng thực tế, không dùng một mức giá chung hay so sánh “rẻ nhất”.",
+    "Hai nhà cùng hỏi “thông cống bao nhiêu” có thể nhận hai câu trả lời khác nhau. Một nhà tắc lưới bồn rửa; nhà kia tắc ống ngang dưới nền. Hút hầm gần cổng cũng khác hầm sâu trong hẻm. Các yếu tố dưới đây làm chi phí lệch — không ghi số giá.",
+    "MTX báo giá theo việc sẽ làm, không niêm yết một mức cho mọi nhà, không so “rẻ nhất”.",
   ],
   sections: [
     {
@@ -29,8 +29,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Vì sao không thể áp một mức giá cho mọi trường hợp",
       level: 2,
       paragraphs: [
-        "Thông cống có thể là tắc nông miệng thoát hoặc tắc sâu ống ngang. Hút hầm có thể là hầm nhỏ gần cổng hoặc hầm xa, hẻm hẹp. Gộp thành một giá niêm yết khiến khách hiểu nhầm và không đúng việc sẽ làm.",
-        "Chi phí thông đường ống thoát nước và chi phí hút hầm là hai nhóm việc. MTX báo từng hạng mục sau khi nắm việc, không gộp thành một gói ẩn.",
+        "Thông cống có thể là tắc nông miệng thoát hoặc tắc sâu ống ngang. Hút hầm có thể là hầm nhỏ gần cổng hoặc hầm xa, hẻm hẹp. Một giá niêm yết khiến khách hiểu nhầm việc sẽ làm.",
+        "Thông đường ống và hút hầm là hai nhóm việc. MTX báo từng hạng mục sau khi nắm việc, không gộp thành một gói ẩn.",
       ],
     },
     {
@@ -38,8 +38,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Yếu tố ảnh hưởng giá thông cống",
       level: 2,
       paragraphs: [
-        "Tình trạng: thoát chậm, tắc hẳn, trào, một điểm hay nhiều điểm. Vị trí: bếp, nhà tắm, ống đứng, cống sân, độ sâu. Phương pháp: tùy đoạn ống và mức tắc, thiết bị khác nhau — MTX chọn sau khảo sát, không hứa một máy cho mọi ống.",
-        "Khối lượng công việc: thời gian, số vị trí, có phải xử lý thêm điểm phát sinh khi mở ống. Giá thông cống Biên Hòa trên các trang rao vặt thường không nêu các yếu tố này; bạn nên hỏi rõ phạm vi trước khi đồng ý.",
+        "Tình trạng: chậm, tắc hẳn, trào, một điểm hay nhiều điểm. Vị trí: bếp, nhà tắm, ống đứng, cống sân, độ sâu. Cách làm chọn sau khi xem ống — không hứa một máy cho mọi nhà.",
+        "Khối lượng: thời gian, số vị trí, có phát sinh khi mở ống. Giá trên trang rao vặt thường không nêu các ý này. Hỏi rõ phạm vi trước khi đồng ý.",
       ],
     },
     {
@@ -47,8 +47,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Yếu tố ảnh hưởng giá hút hầm cầu",
       level: 2,
       paragraphs: [
-        "Loại công trình: hộ gia đình, nhà trọ, cửa hàng, nhà hàng — mức chứa và điều kiện làm việc khác nhau. Tình trạng thực tế: hầm gần đầy, đã trào, nắp khó mở. Khối lượng: dung tích lấy đi, có cần xử lý thêm không.",
-        "Điều kiện tiếp cận: khoảng cách từ vị trí xe đến nắp, số ống cần kéo, sân hẹp, trong hẻm. Báo giá hút hầm cầu chỉ sát khi các ý này được mô tả hoặc xem trực tiếp.",
+        "Loại nhà: hộ, nhà trọ, cửa hàng, nhà hàng — mức chứa và mặt bằng khác nhau. Tình trạng: gần đầy, đã trào, nắp khó mở. Khối lượng: dung tích lấy đi, có việc kèm theo không.",
+        "Tiếp cận: xe đến nắp bao xa, số ống kéo, sân hẹp, trong hẻm. Báo giá chỉ sát khi các ý này được mô tả hoặc xem trực tiếp.",
       ],
     },
     {
@@ -56,8 +56,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Vì sao công trình trong hẻm nhỏ cần khảo sát",
       level: 2,
       paragraphs: [
-        "Hẻm nhỏ ảnh hưởng chỗ đặt xe, chiều dài ống và thời gian. Hai nhà cùng “hút hầm” có thể khác nhau hoàn toàn về tiếp cận. Khảo sát tránh báo giá trên giả định sai.",
-        "MTX không cam kết mọi hẻm đều làm được theo cùng cách. Nếu mặt bằng không phù hợp, sẽ nói trước khi triển khai.",
+        "Hẻm hẹp đổi chỗ đỗ xe, chiều dài ống và thời gian. Hai nhà cùng chữ “hút hầm” có thể khác nhau hoàn toàn về tiếp cận. Khảo sát tránh báo giá trên giả định sai.",
+        "Không cam kết mọi hẻm làm được theo cùng cách. Mặt bằng không phù hợp thì nói trước khi triển khai.",
       ],
     },
     {
@@ -65,8 +65,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Câu hỏi nên làm rõ trước khi đồng ý sử dụng dịch vụ",
       level: 2,
       paragraphs: [
-        "Hỏi phạm vi: thông điểm nào, hút hầm nào, có phát sinh nếu mở thêm điểm. Hỏi điều kiện mặt bằng: cần dọn gì, nắp hầm có cần lộ không. Hỏi cách chốt chi phí: sau khảo sát hay đã chốt trước khi làm. Hỏi bảo hành: áp dụng thế nào, không chấp nhận số tháng bịa trên mạng.",
-        "Liên hệ MTX, mô tả tình trạng, nhận tư vấn giá thông cống hút hầm cầu theo việc thực tế. Trang tư vấn giá giải thích cách nhận báo giá; chi phí chốt theo nhà cụ thể.",
+        "Phạm vi: thông điểm nào, hút hầm nào, phát sinh nếu mở thêm điểm thì sao. Mặt bằng: cần dọn gì, nắp hầm có cần lộ không. Cách chốt chi phí: sau khảo sát hay đã chốt trước khi làm. Bảo hành: áp dụng thế nào — đừng tin số tháng trên mạng nếu chưa được nói rõ.",
+        "Mô tả tình trạng, nhận tư vấn theo việc thực tế. Trang tư vấn giá giải thích cách nhận báo giá; số tiền chốt theo nhà cụ thể.",
       ],
     },
     {
@@ -74,8 +74,8 @@ export const giaThongCongHutHamCau: BlogPost = {
       heading: "Sau khi được báo giá",
       level: 2,
       paragraphs: [
-        "Chỉ đồng ý khi đã hiểu phạm vi: điểm thông hoặc hầm hút, mặt bằng cần dọn, và chi phí đã chốt theo khảo sát. Nếu phát sinh hạng mục khi làm, MTX cần nói rõ trước khi tiếp tục — bạn có quyền hỏi lại.",
-        "Không dùng bài này để tự ước số tiền. Chi phí thông cống Biên Hòa và hút hầm cầu Biên Hòa chỉ có ý nghĩa khi gắn với nhà cụ thể. Liên hệ Zalo hoặc điện thoại MTX để được tư vấn.",
+        "Đồng ý khi đã hiểu phạm vi: điểm thông hoặc hầm hút, mặt bằng cần dọn, chi phí đã chốt theo khảo sát. Phát sinh khi đang làm thì cần nói rõ trước khi tiếp tục — bạn có quyền hỏi lại.",
+        "Đừng dùng bài này để tự ước số tiền. Chi phí chỉ có ý nghĩa khi gắn với nhà cụ thể.",
       ],
     },
   ],
@@ -83,17 +83,17 @@ export const giaThongCongHutHamCau: BlogPost = {
     {
       question: "Vì sao MTX không ghi giá sẵn?",
       answer:
-        "Vì tình trạng, vị trí, phương pháp, khối lượng và tiếp cận khác nhau. Niêm yết một số hoặc mức “từ…” dễ sai với việc sẽ làm.",
+        "Tình trạng, vị trí, cách làm, khối lượng và tiếp cận khác nhau. Niêm yết một số hoặc mức “từ…” dễ sai với việc sẽ làm.",
     },
     {
       question: "Khảo sát có mất phí không?",
       answer:
-        "Điều kiện cụ thể trao đổi khi liên hệ. Hãy hỏi MTX trước khi hẹn.",
+        "Điều kiện cụ thể trao đổi khi liên hệ. Hỏi trước khi hẹn.",
     },
     {
       question: "Làm cả thông cống và hút hầm thì tính sao?",
       answer:
-        "Hai việc khác phạm vi. MTX chỉ làm hạng mục đã thống nhất sau khảo sát, báo rõ từng phần, không gộp mơ hồ.",
+        "Hai việc khác phạm vi. Chỉ làm hạng mục đã thống nhất sau khảo sát, báo rõ từng phần, không gộp mơ hồ.",
     },
   ],
   relatedSlugs: [
@@ -106,7 +106,7 @@ export const giaThongCongHutHamCau: BlogPost = {
     { href: "/bang-gia", label: "Cách MTX tư vấn chi phí" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Mô tả tình trạng và mặt bằng, rồi liên hệ MTX qua Zalo hoặc điện thoại để được tư vấn và báo giá thông cống, hút hầm cầu tại Biên Hòa theo việc thực tế.",
+    title: "Hỏi gì trước khi đồng ý",
+    body: "Hai nhà cùng chữ “thông cống” có thể khác việc hoàn toàn. Hỏi phạm vi và cách chốt chi phí trước khi đồng ý. MTX báo giá sau khi nắm việc, không niêm yết một số cho mọi nhà.",
   },
 };

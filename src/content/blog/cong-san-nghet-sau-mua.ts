@@ -6,12 +6,12 @@ export const congSanNghetSauMua: BlogPost = {
   category: "drain",
   categoryLabel: "Thông cống",
   title: "Cống sân nghẹt sau mưa: cách hạn chế đọng nước nhà phố",
-  seoTitle: "Cống Sân Nghẹt Sau Mưa: Cách Xử Lý | MTX Biên Hòa",
+  seoTitle: "Cống sân nghẹt sau mưa – MTX Biên Hòa",
   dateModified: "2026-12-16",
   metaDescription:
-    "Cống sân nhà phố đọng nước sau mưa thường do lá, rác và cát. Cách kiểm tra miệng thoát an toàn và khi nào liên hệ MTX thông cống tại Biên Hòa.",
+    "Sau mưa, lá và cát dễ bịt miệng cống sân nhà phố. Cách dọn song an toàn, khi nào đọng nước là tắc ống, và lúc nên gọi thợ tại Biên Hòa.",
   description:
-    "Vì sao cống sân đọng sau mưa, việc nhà có thể làm ở miệng thoát, và khi nào nên liên hệ MTX.",
+    "Vì sao sân đọng sau mưa, việc nhà làm được ở miệng thoát, và khi nào cần xem ống dưới nền.",
   datePublished: "2026-12-16",
   cover: {
     src: media.blogCongSan.src,
@@ -20,8 +20,8 @@ export const congSanNghetSauMua: BlogPost = {
     height: media.blogCongSan.height,
   },
   intro: [
-    "Tại nhà phố ở Biên Hòa, sau những trận mưa lớn, lá cây, đất và cát có thể theo dòng nước tập trung tại miệng thoát sân. Khi song chắn rác bị che kín hoặc đường ống thoát nước gặp vấn đề, nước dễ đọng lại khiến sân lâu khô. Bài viết hướng dẫn cách quan sát và dọn rác ở miệng thoát an toàn, không thay thế việc thông đường ống âm nền.",
-    "Chỉ nhặt rác trên song, không tháo nắp hầm, không chọc que sâu. Nếu nước không rút sau khi miệng sạch, hoặc đọng kèm mùi hôi nhà vệ sinh, liên hệ Môi Trường Xanh (MTX) để được tư vấn kiểm tra tình trạng đường ống và tư vấn phương án xử lý phù hợp.",
+    "Sau trận mưa lớn, lá, đất và cát thường bị nước cuốn về miệng cống sân. Song bịt kín thì nước đọng thành vũng, sân lâu khô. Việc nhà làm được là nhặt rác trên song — không phải luồn ống dưới nền.",
+    "Đừng mở nắp bê tông nếu chưa chắc đó là cống thu hay nắp hầm. Song sạch mà nước vẫn không rút, hoặc đọng kèm mùi nhà vệ sinh, nên nhờ người đến xem hiện trường.",
   ],
   sections: [
     {
@@ -29,8 +29,8 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Vì sao cống sân dễ đọng sau mưa",
       level: 2,
       paragraphs: [
-        "Mưa cuốn lá, đất, túi nilon và cát vào miệng thoát. Miệng thu nước là nơi lá cây, đất, túi nilon và cát dễ tập trung trước khi nước chảy vào đường ống. Nếu song chắn rác bị che kín, nước thoát chậm hoặc đọng lại trên mặt sân. Một phần cát và đất mịn cũng có thể lọt xuống, tích tụ trong đường ống theo thời gian.",
-        "Cống sân khác cống bếp và nhà tắm: rác chủ yếu từ ngoài trời. Một sân chậm trong khi bồn rửa trong nhà vẫn thoát bình thường thường là nghẹt cục bộ ở sân, chưa đủ để kết luận cả nhà tắc.",
+        "Mưa rửa mặt sân, cuốn theo lá, túi nilon và cát. Song nhà phố thường thấp hơn nền một chút nên rác dừng ngay miệng thoát. Cát mịn lọt xuống ống ngang dưới sân, lắng dần nếu miệng thoát lâu không dọn.",
+        "Khác bếp và nhà tắm: rác sân đến từ ngoài trời. Sân chậm trong khi bồn rửa trong nhà vẫn thoát bình thường thì thường tắc ở sân, chưa đủ để nói cả nhà nghẹt.",
       ],
     },
     {
@@ -38,14 +38,14 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Kiểm tra miệng thoát trước khi nghĩ đến ống sâu",
       level: 2,
       paragraphs: [
-        "Nhìn song: lá dính, túi nilon, đất đóng. Gỡ bằng tay hoặc chổi, bỏ rác vào thùng, không xả xuống miệng. Lau mặt song cho nước có lối vào.",
-        "Không tự ý mở nắp hố ga hoặc nắp bể phốt, đặc biệt khi nắp nặng hoặc không xác định được cấu tạo bên dưới. Việc nhầm lẫn vị trí có thể gây mất an toàn và khiến bạn tiếp xúc với chất thải. Nhầm chỗ dễ bẩn và nguy hiểm.",
+        "Nhìn song: lá dính, túi nilon, đất đóng. Gỡ tay hoặc chổi, bỏ rác vào thùng — đừng xả lại xuống miệng. Lau mặt song cho nước có lối vào.",
+        "Nắp bê tông lớn chưa chắc là cống thu. Có thể là nắp hầm. Mở nhầm thì bẩn và nguy hiểm. Chỉ xử lý phần nhìn thấy trên song.",
       ],
       bullets: [
         "Nhặt lá, rác, cát trên song; bỏ vào thùng rác.",
-        "Không dùng thanh sắt, dây kim loại hoặc vòi xịt áp lực cao để chọc sâu vào đường ống âm nền.",
+        "Không chọc sắt, dây điện hay vòi áp lực mạnh xuống ống âm.",
         "Không đổ hóa chất thông cống ra sân.",
-        "Sân vẫn đọng sau khi song sạch: dừng và liên hệ MTX.",
+        "Sân vẫn đọng sau khi song sạch: dừng, nhờ xem hiện trường.",
       ],
     },
     {
@@ -53,8 +53,8 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Thói quen hạn chế tái nghẹt cống sân",
       level: 2,
       paragraphs: [
-        "Quét sân trước mùa mưa nếu cây rụng lá nhiều. Bạn có thể sử dụng lưới chắn lá phù hợp với miệng thoát, nhưng cần chọn loại không cản trở dòng nước. Kiểm tra và làm sạch thường xuyên, nhất là trước và trong mùa mưa. Nếu thấy nước bắt đầu dâng quanh miệng thoát, hãy kiểm tra và lấy rác tích tụ trên lưới. Không để bao rác, chậu cây chắn miệng thoát.",
-        "Nhà trọ, cửa hàng mặt tiền: thống nhất chỗ đổ rác, không quét thẳng vào cống. Việc này chỉ giảm rác mới; tắc cũ trong ống vẫn cần khảo sát.",
+        "Cây rụng nhiều thì quét sân trước mùa mưa. Lưới hoặc rổ thô khớp miệng thoát giữ lá, nhớ nhấc khi mưa to kẻo nước tràn. Đừng để bao rác hay chậu cây chắn miệng.",
+        "Nhà trọ, cửa hàng mặt tiền: thống nhất chỗ đổ rác, đừng quét thẳng vào cống. Cách này chỉ giảm rác mới. Tắc cũ trong ống vẫn phải xem tận nơi.",
       ],
     },
     {
@@ -62,8 +62,8 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Giới hạn của việc tự làm",
       level: 2,
       paragraphs: [
-        "Dọn miệng không thông đoạn ống dưới nền, hố ga kín hoặc chỗ ống gãy. Nước đọng cả lối đi, trào vào nhà, hoặc nhiều miệng sân cùng chậm là dấu hiệu vượt quá nhặt rác.",
-        "MTX không cam kết “dọn song là hết đọng”. Mưa lớn, độ dốc sân và ống cũ đều ảnh hưởng. Kết luận phương án sau khi xem thực tế.",
+        "Dọn miệng không thông ống dưới nền, hố ga kín hay chỗ ống gãy. Nước đọng cả lối đi, tràn vào nhà, hoặc nhiều miệng sân cùng chậm thì đã vượt bước nhặt rác.",
+        "Mưa lớn, sân ít dốc, ống cũ cũng làm nước đứng lâu. Dọn song xong chưa chắc hết đọng. Phương án cụ thể chỉ có sau khi nhìn hiện trường.",
       ],
     },
     {
@@ -71,8 +71,7 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Liên hệ khi sân đọng dù song sạch, nước tràn vào nhà, hoặc cống sân chậm kèm mùi. MTX tiếp nhận thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa cho hộ gia đình, nhà trọ, cửa hàng.",
-        "Mô tả: sân trước hay sau, mưa vừa hay to, đã nhặt rác chưa, nước có vào nhà không. Chi phí MTX tư vấn theo tình trạng thực tế khi liên hệ.",
+        "Song sạch mà sân vẫn đọng, nước tràn vào nhà, hoặc đọng kèm mùi thì việc nhà ở miệng thoát đã hết. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem ống dưới sân.",
       ],
     },
   ],
@@ -80,17 +79,17 @@ export const congSanNghetSauMua: BlogPost = {
     {
       question: "Cống sân đọng sau mưa có phải hầm cầu đầy không?",
       answer:
-        "Không thể kết luận hầm cầu đầy chỉ từ hiện tượng nước đọng ở cống sân. Nguyên nhân có thể nằm ở miệng thoát hoặc đường ống thoát nước sân. Nếu đồng thời có dấu hiệu bất thường ở bồn cầu hoặc nhà vệ sinh, bạn nên kiểm tra thêm hệ thống thoát nước và hầm cầu. MTX tiếp nhận thông tin để tư vấn phương án phù hợp.",
+        "Không hẳn. Nhiều nhà chỉ tắc miệng hoặc ống sân. Hầm đầy thường kèm bồn cầu chậm, mùi nhà vệ sinh. Cần đối chiếu thêm, không kết luận từ một vũng nước sân.",
     },
     {
       question: "Tự thông cống sân bằng vòi xịt có được không?",
       answer:
-        "Xịt mặt song cho sạch rác bề mặt thì được. Không xịt áp lực mạnh xuống ống âm nếu không biết ống đi đâu; dễ đẩy rác sâu hơn.",
+        "Xịt mặt song cho sạch rác bề mặt thì được. Đừng xịt áp lực mạnh xuống ống âm khi không biết ống đi đâu — dễ đẩy rác sâu hơn.",
     },
     {
-      question: "MTX nhận thông cống sân ở đâu?",
+      question: "Nước mưa tràn vào nhà thì làm gì trước?",
       answer:
-        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
+        "Ngừng xả thêm nước trong nhà nếu có thể, nhặt rác trên song, tránh mở nắp hầm.",
     },
   ],
   relatedSlugs: [
@@ -102,7 +101,7 @@ export const congSanNghetSauMua: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Nếu sân vẫn đọng sau khi đã nhặt rác trên song, liên hệ MTX qua Zalo hoặc điện thoại để được tư vấn thông đường ống thoát nước tại Biên Hòa.",
+    title: "Việc nhà làm được",
+    body: "Quét sân, nhặt lá trên song, đừng để chậu cây chắn miệng thoát. Song sạch mà nước vẫn đứng thì dừng chọc sâu — ống dưới nền không xử lý bằng chổi.",
   },
 };
