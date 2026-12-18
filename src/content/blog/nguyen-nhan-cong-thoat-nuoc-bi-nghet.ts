@@ -96,8 +96,7 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
       heading: "Khi nào nên liên hệ MTX để được tư vấn",
       level: 2,
       paragraphs: [
-        "Tắc lặp lại, trào, nhiều điểm cùng chậm, hoặc không muốn đưa dụng cụ vào ống — lúc đó nên gọi. MTX thông cống và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói loại nhà, chỗ nghi ngờ, đã tự làm gì, đã đổ hóa chất chưa. Chi phí theo việc thực tế.",
+        "Tắc lặp lại, trào, nhiều điểm cùng chậm thì thói quen và lưới chắn không còn đủ. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem đoạn đã đặc hoặc xuống cấp.",
       ],
     },
   ],
@@ -126,7 +125,7 @@ export const nguyenNhanCongThoatNuocBiNghet: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã đổi thói quen và dọn lưới mà ống vẫn tắc lại thì tắc có thể nằm sâu hơn miệng thoát. Liên hệ MTX qua Zalo hoặc điện thoại.",
+    title: "Giảm rác mới",
+    body: "Lưới tóc, hớt mỡ, không xả khăn ướt: giảm rác vào ống. Ống đã đặc, gãy hoặc tắc lặp lại thì thói quen không thay thông ống.",
   },
 };

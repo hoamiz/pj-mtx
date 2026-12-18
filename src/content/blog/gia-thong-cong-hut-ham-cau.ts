@@ -75,7 +75,7 @@ export const giaThongCongHutHamCau: BlogPost = {
       level: 2,
       paragraphs: [
         "Đồng ý khi đã hiểu phạm vi: điểm thông hoặc hầm hút, mặt bằng cần dọn, chi phí đã chốt theo khảo sát. Phát sinh khi đang làm thì cần nói rõ trước khi tiếp tục — bạn có quyền hỏi lại.",
-        "Đừng dùng bài này để tự ước số tiền. Chi phí chỉ có ý nghĩa khi gắn với nhà cụ thể. Liên hệ Zalo hoặc điện thoại MTX.",
+        "Đừng dùng bài này để tự ước số tiền. Chi phí chỉ có ý nghĩa khi gắn với nhà cụ thể.",
       ],
     },
   ],
@@ -106,7 +106,7 @@ export const giaThongCongHutHamCau: BlogPost = {
     { href: "/bang-gia", label: "Cách MTX tư vấn chi phí" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Mô tả chỗ nghẹt hoặc nắp hầm, hẻm xe vào được không, rồi liên hệ MTX qua Zalo hoặc điện thoại để nhận báo giá theo việc thực tế.",
+    title: "Hỏi gì trước khi đồng ý",
+    body: "Hai nhà cùng chữ “thông cống” có thể khác việc hoàn toàn. Hỏi phạm vi và cách chốt chi phí trước khi đồng ý. MTX báo giá sau khi nắm việc, không niêm yết một số cho mọi nhà.",
   },
 };

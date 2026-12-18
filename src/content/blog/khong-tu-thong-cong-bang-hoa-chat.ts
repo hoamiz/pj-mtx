@@ -20,7 +20,7 @@ export const khongTuThongCongBangHoaChat: BlogPost = {
     height: media.blogKhongHoaChat.height,
   },
   intro: [
-    "Bồn rửa chậm, nhiều nhà với ngay chai thông cống hoặc ấm nước sôi. Ống nhựa nhà phố không chịu sốc nhiệt và hóa chất mạnh như ống gang. Phần dưới nói việc nên tránh — không hướng dẫn pha chế.",
+    "Bồn rửa chậm, nhiều nhà với ngay chai thông cống hoặc ấm nước sôi. Nước sôi và hóa chất không phù hợp có thể ảnh hưởng ống nhựa, gioăng và mối nối — mức độ tùy vật liệu và tình trạng ống. Phần dưới nói việc nên tránh, không hướng dẫn pha chế.",
     "Nước đã ứ, trào, hoặc chậm nhiều ngày thì đừng thử thêm chất lỏng. Dọn miệng thoát, rồi nhờ xem hiện trường nếu vẫn không rút.",
   ],
   sections: [
@@ -38,7 +38,7 @@ export const khongTuThongCongBangHoaChat: BlogPost = {
       heading: "Vì sao không đổ nước sôi vào bồn rửa hay phễu",
       level: 2,
       paragraphs: [
-        "Nước sôi làm mềm mỡ sát miệng, nhưng ống PVC nhà dân không thiết kế để chịu sốc nhiệt liên tục. Gioăng và keo nối có thể kém kín. Mỡ tan rồi đặc lại xa hơn trên ống ngang.",
+        "Nước sôi có thể làm mềm mỡ sát miệng, nhưng cũng có thể ảnh hưởng ống nhựa, gioăng và keo nối tùy loại ống và nhiệt độ. Mỡ tan rồi đặc lại xa hơn trên ống ngang cũng gặp.",
         "Đừng pha nước sôi với hóa chất. Hơi và bắn nguy hiểm. Đã đổ nhầm thì nói rõ khi gọi thợ, đừng giấu.",
       ],
     },
@@ -71,8 +71,7 @@ export const khongTuThongCongBangHoaChat: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Dọn miệng xong vẫn chậm, đã trào, hoặc đã lỡ đổ hóa chất mà vẫn tắc — lúc đó nên gọi. MTX thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói bếp, nhà tắm hay sân; đã đổ hóa chất hoặc nước sôi chưa; nước có trào không. Chi phí theo việc thực tế.",
+        "Dọn miệng xong vẫn chậm, đã trào, hoặc đã lỡ đổ hóa chất mà vẫn tắc thì dừng thử thêm chất lỏng. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem ống — nhớ nói đã đổ hóa chất hay nước sôi chưa.",
       ],
     },
   ],
@@ -102,7 +101,7 @@ export const khongTuThongCongBangHoaChat: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Miệng thoát đã sạch mà nước vẫn đứng thì đừng đổ thêm chai thông cống. Liên hệ MTX qua Zalo hoặc điện thoại, nhớ nói đã dùng hóa chất hay chưa.",
+    title: "Việc nhà dừng ở đâu",
+    body: "Dọn lưới, ngừng đổ dầu và giấy ướt. Đừng thêm chai thông cống hay nước sôi. Miệng sạch mà nước đứng thì dừng thử chất lỏng.",
   },
 };

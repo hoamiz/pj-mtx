@@ -71,8 +71,7 @@ export const luoiChanTocNhaTamHanCheNghetCong: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Sàn ứ dù lưới sạch, mùi kéo dài, hoặc nhà tắm chậm kèm bồn cầu ục — lúc đó nên gọi. MTX thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói nhà tắm nào, lưới đã rửa chưa, xả bồn cầu có trào không. Chi phí theo việc thực tế.",
+        "Sàn ứ dù lưới sạch, mùi kéo dài, hoặc nhà tắm chậm kèm bồn cầu ục thì rửa lưới không còn đủ. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem dưới phễu.",
       ],
     },
   ],
@@ -102,7 +101,7 @@ export const luoiChanTocNhaTamHanCheNghetCong: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Lưới đã sạch mà sàn tắm vẫn ứ thì tắc có thể nằm dưới phễu. Liên hệ MTX qua Zalo hoặc điện thoại, nói luôn bồn cầu có ục khi tắm hay không.",
+    title: "Giữ miệng phễu sạch",
+    body: "Đặt lưới khớp miệng phễu, gỡ tóc bỏ thùng rác, đừng xả bồn cầu. Sàn vẫn ứ sau khi lưới sạch thì búi có thể nằm dưới nắp — đừng chọc que sắc.",
   },
 };

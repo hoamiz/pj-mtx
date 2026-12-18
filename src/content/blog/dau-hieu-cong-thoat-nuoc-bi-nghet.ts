@@ -66,7 +66,7 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
       level: 2,
       paragraphs: [
         "Cục bộ: một chậu, một sàn tắm, một phễu; chỗ khác bình thường. Hay gặp tóc, thức ăn, xà phòng sát miệng thoát.",
-        "Nằm sâu hơn: nhiều phòng cùng chậm, bồn cầu ục khi tắm, cống sân sủi khi dùng nước trong nhà. Thông miệng nông lúc này thường không đủ. Phương án cụ thể chỉ có sau khi xem nhà.",
+        "Nằm sâu hơn: nhiều phòng cùng chậm, bồn cầu ục khi tắm, cống sân sủi khi dùng nước trong nhà. Thông miệng nông lúc này thường không đủ; đoạn âm tường phải nhìn hiện trường mới nói được.",
       ],
     },
     {
@@ -98,8 +98,7 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Nước đã trào, mùi kéo dài, chậm nhiều vị trí, hoặc lưới sạch mà vẫn không rút — lúc đó nên gọi. MTX thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói loại nhà, chỗ chậm (bồn rửa, nhà tắm, sân), đã tự kiểm tra gì. Chi phí theo việc thực tế.",
+        "Nước trào, mùi kéo dài, chậm nhiều vị trí, hoặc lưới sạch mà vẫn không rút thì quan sát đã đủ để biết việc nhà không còn. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem ống.",
       ],
     },
   ],
@@ -128,7 +127,7 @@ export const dauHieuCongThoatNuocBiNghet: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã ghi chỗ chậm, chỗ trào và chỗ vẫn thoát được thì đủ để mô tả hiện trường. Liên hệ MTX qua Zalo hoặc điện thoại nếu nước không cải thiện sau khi dọn lưới.",
+    title: "Ghi chỗ nào chậm",
+    body: "Ghi chỗ chậm, chỗ trào, chỗ vẫn thoát được. Một điểm khác nhiều điểm cùng lúc. Lưới sạch mà nước không rút thì dấu hiệu đã vượt bước vệ sinh miệng.",
   },
 };

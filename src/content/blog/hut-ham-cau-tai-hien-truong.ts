@@ -95,7 +95,7 @@ export const hutHamCauTaiHienTruong: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Nắp hầm ở đâu và xe vào hẻm được không — hai ý đó nên nói trước. Liên hệ MTX qua Zalo hoặc điện thoại để tư vấn hút hầm tại Biên Hòa.",
+    title: "Điều kiện hút tại hiện trường",
+    body: "Xe đứng gần nhất có thể, ống kéo tới nắp. Hẻm hẹp, sân chung hay nắp trong WC đổi cách làm. Chưa xác định nắp, hoặc ống không tới, thì chưa hút được trong lần đó.",
   },
 };

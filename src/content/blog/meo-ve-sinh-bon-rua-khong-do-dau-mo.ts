@@ -71,8 +71,7 @@ export const meoVeSinhBonRuaKhongDoDauMo: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Đã hớt mỡ, rửa lưới mà nước vẫn chậm; mùi từ miệng thoát; máy giặt chạy làm bồn sủi — lúc đó nên gọi. MTX thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa.",
-        "Nhắn Zalo hoặc gọi: nói đây là bồn rửa bếp, đã đổ dầu chưa, chậm một chậu hay cả nhà. Chi phí theo việc thực tế.",
+        "Đã hớt mỡ, rửa lưới mà nước vẫn chậm, có mùi, hoặc máy giặt chạy làm bồn sủi thì tắc đã xuống ống. Việc nhà dừng ở miệng thoát và cách rửa chén.",
       ],
     },
   ],
@@ -102,7 +101,7 @@ export const meoVeSinhBonRuaKhongDoDauMo: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã ngừng đổ dầu và rửa lưới mà bồn vẫn chậm thì ống có thể đã đặc. Liên hệ MTX qua Zalo hoặc điện thoại, nói rõ một chậu hay cả nhà.",
+    title: "Giữ thói quen bếp",
+    body: "Hớt mỡ nguội, cạo đĩa trước khi rửa, lưới trên miệng thoát. Bồn chậm một mình sau khi lưới sạch thì nghi ống dưới chậu đã đặc — đừng đổ hóa chất hay nước sôi.",
   },
 };

@@ -71,8 +71,7 @@ export const khongXaGiayUotXuongBonCau: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Xả không xuống, trào, ục kèm nhà tắm ứ, hoặc tắc lại dù đã ngừng giấy ướt — lúc đó nên gọi. MTX thông cống và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói đây là bồn cầu, đã xả giấy ướt hay vật gì, nước có lên sàn không. Chi phí theo việc thực tế.",
+        "Xả không xuống, trào, ục kèm nhà tắm ứ, hoặc tắc lại dù đã ngừng giấy ướt thì dừng nhồi dây xuống bệ. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem ống gần bồn cầu.",
       ],
     },
   ],
@@ -102,7 +101,7 @@ export const khongXaGiayUotXuongBonCau: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã ngừng xả giấy ướt mà bồn cầu vẫn ục hoặc xuống chậm thì nên nhờ xem ống. Liên hệ MTX qua Zalo hoặc điện thoại.",
+    title: "Thói quen xả bồn cầu",
+    body: "Để thùng rác trong toilet, xả giấy vệ sinh từng lượng vừa, khăn ướt bỏ rác. Bồn cầu vẫn ục sau khi đã ngừng giấy ướt thì đừng tự nhồi dây xuống bệ.",
   },
 };

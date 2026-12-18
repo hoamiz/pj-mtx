@@ -77,7 +77,7 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
     {
       question: "Thông cống có bắt buộc đục sàn không?",
       answer:
-        "Không. Nhiều nhà chỉ thông từ miệng thoát. Đục sàn khi xem nhà cho thấy ống dưới nền không xử lý được từ trên.",
+        "Không. Nhiều nhà chỉ thông từ miệng thoát. Đục sàn khi khảo sát cho thấy ống dưới nền không xử lý được từ trên.",
     },
     {
       question: "Đục xong MTX có lát gạch lại không?",
@@ -98,7 +98,7 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã thông miệng ống mà nước vẫn không thoát thì có thể tắc nằm dưới nền. Liên hệ MTX qua Zalo hoặc điện thoại, mô tả vị trí sàn ướt hoặc nhánh nào chậm.",
+    title: "Khi nào mới đục sàn",
+    body: "Đục sàn không phải bước mặc định. Chỉ mở nền khi đoạn ống chôn không xử lý được từ miệng thoát. Phạm vi đục và hoàn thiện nền cần thống nhất trước.",
   },
 };

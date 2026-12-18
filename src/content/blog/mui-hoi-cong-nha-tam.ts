@@ -71,8 +71,7 @@ export const muiHoiCongNhaTam: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Lưới đã sạch mà mùi vẫn nặng, hoặc kèm thoát chậm, trào, nghi hầm — lúc đó nên gọi. MTX làm thông cống và hút hầm cầu tại Biên Hòa; việc nào làm thì chốt sau khi xem nhà.",
-        "Nói mùi chỉ nhà tắm hay cả nhà, lưới đã rửa chưa, bồn cầu có chậm không. Chi phí theo việc thực tế.",
+        "Lưới đã sạch mà mùi vẫn nặng, hoặc kèm thoát chậm, trào, thì việc nhà ở phễu đã hết. MTX thông cống hoặc hút hầm tại Biên Hòa tùy nguồn mùi — chốt sau khi xem hiện trường, không đoán từ một mình mùi nhà tắm.",
       ],
     },
   ],
@@ -103,7 +102,7 @@ export const muiHoiCongNhaTam: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã rửa lưới và xả nước vào phễu mà mùi vẫn nặng thì đừng mở hầm. Liên hệ MTX qua Zalo hoặc điện thoại, nói rõ bồn cầu có chậm hay không.",
+    title: "Phân biệt nguồn mùi",
+    body: "Rửa lưới, xả nước vào phễu nếu phòng ít dùng. Mùi sát sàn khác mùi cả toilet kèm bồn cầu chậm. Đừng mở nắp hầm vì một mình mùi nhà tắm.",
   },
 };

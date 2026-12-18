@@ -20,8 +20,8 @@ export const dauHieuHamCauDay: BlogPost = {
     height: media.blogDauHieuHam.height,
   },
   intro: [
-    "Bồn cầu xả xong nước xuống chậm hơn mọi khi, toilet có mùi dù đã lau sàn. Hầm gần đầy thường báo từ từ, không phải một lần xả. Một biểu hiện chưa đủ để kết luận hầm đã đầy.",
-    "Tắc ống gần bệ cũng cho cảm giác tương tự. Việc nhà là ghi nhận triệu chứng và không mở nắp hầm. Kết luận tình trạng thuộc khảo sát khi có người đến nhà.",
+    "Bồn cầu xả xong nước xuống chậm hơn mọi khi, toilet có mùi dù đã lau sàn. Có thể hầm đang tích nhiều bùn, cũng có thể tắc ống hoặc thông hơi kém. Một biểu hiện chưa đủ để nói hầm đã đầy.",
+    "Việc nhà là ghi nhận triệu chứng và không mở nắp hầm. Nguyên nhân cụ thể chỉ rõ khi xem hiện trường.",
   ],
   sections: [
     {
@@ -29,8 +29,8 @@ export const dauHieuHamCauDay: BlogPost = {
       heading: "Bồn cầu thoát nước chậm hoặc bất thường",
       level: 2,
       paragraphs: [
-        "Hầm gần đầy thì nước từ bồn cầu không còn chỗ lắng tốt: mực nước xuống chậm, ục, sủi. Đã kiểm tra không kẹt giấy ở họng bệ mà vẫn lặp nhiều ngày — đừng chỉ nghĩ “thông bồn cầu”.",
-        "Nhà đông người, nhà trọ hay thấy chậm cuối ngày. Nhà ít người có thể chỉ chậm sau dịp khách về đông. Tần suất dùng ảnh hưởng tốc độ đầy; không có lịch hút chung cho mọi nhà.",
+        "Hầm tích tụ nhiều bùn và chất thải có thể làm giảm dung tích hữu dụng. Bồn cầu xuống chậm, ục hoặc sủi cũng có thể do nghẹt ống, thông hơi kém, hoặc đoạn thoát sau hầm. Đã kiểm tra không kẹt giấy ở họng bệ mà vẫn lặp nhiều ngày thì ghi thêm dấu hiệu khác — đừng chỉ nghĩ “thông bồn cầu”, cũng đừng kết luận ngay là hầm đầy.",
+        "Nhà đông người, nhà trọ hay thấy chậm cuối ngày hơn nhà ít người. Tần suất dùng ảnh hưởng tốc độ hầm tích bùn, không phải mọi nhà cùng một lịch hút. Chậm cuối ngày vẫn có thể là tắc ống — cần đối chiếu thêm mùi, nắp hầm và các điểm thoát khác.",
       ],
     },
     {
@@ -47,7 +47,7 @@ export const dauHieuHamCauDay: BlogPost = {
       heading: "Nước trào hoặc thoát không ổn định",
       level: 2,
       paragraphs: [
-        "Nước dâng quanh bồn, sàn WC ướt khi xả máy giặt, nắp hầm ẩm sũng, có vệt chảy — nhóm nặng hơn. Hôm nay ổn, hôm sau trào cũng gặp khi hầm không còn dung tích dự phòng.",
+        "Nước dâng quanh bồn, sàn WC ướt khi xả máy giặt, nắp hầm ẩm sũng, có vệt chảy — nhóm nặng hơn, cần xem sớm. Hôm nay ổn, hôm sau trào có thể do hầm không còn dung tích dự phòng, cũng có thể do tắc ống.",
         "Khi trào, giảm xả nhiều thiết bị cùng lúc rồi liên hệ. Không đổ hóa chất “làm trống hầm”: không thay hút và có thể gây nguy hiểm.",
       ],
     },
@@ -74,8 +74,8 @@ export const dauHieuHamCauDay: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Chậm kèm mùi kéo dài, có trào, nắp ẩm, hoặc nhà trọ/cửa hàng dùng nhiều mà lâu chưa hút — lúc đó nên gọi. “Lâu” mỗi công trình khác nhau, không có mốc tháng chung.",
-        "MTX hút hầm cầu tại Biên Hòa. Chi phí theo loại nhà và điều kiện tiếp cận, trao đổi khi khảo sát.",
+        "Chậm kèm mùi kéo dài, có trào, nắp ẩm, hoặc nhà trọ dùng nhiều mà lâu chưa hút — nên đối chiếu vài dấu hiệu với nhau, đừng tự mở hầm. “Lâu” mỗi công trình khác nhau, không có mốc tháng chung.",
+        "Nếu vài dấu hiệu cùng lúc, MTX hút hầm cầu tại Biên Hòa khi khảo sát cho thấy đúng là việc hút.",
       ],
     },
   ],
@@ -83,7 +83,7 @@ export const dauHieuHamCauDay: BlogPost = {
     {
       question: "Hầm cầu đầy có biểu hiện gì rõ nhất?",
       answer:
-        "Không có một biểu hiện “rõ nhất” cho mọi nhà. Hay gặp là bồn cầu thoát chậm, mùi kéo dài và nước lúc được lúc không. Cần vài dấu hiệu rồi xem nhà, không kết luận từ một triệu chứng.",
+        "Không có một biểu hiện “rõ nhất” cho mọi nhà. Hay gặp là bồn cầu thoát chậm, mùi kéo dài và nước lúc được lúc không. Tiếng ục hay sủi một mình chưa đủ để nói hầm đầy.",
     },
     {
       question: "Thông cống có hết mùi hầm không?",
@@ -101,7 +101,7 @@ export const dauHieuHamCauDay: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Nghi hầm đầy thì đừng mở nắp. Liên hệ MTX qua Zalo hoặc điện thoại, nói bồn cầu chậm thế nào và nắp hầm ở đâu.",
+    title: "Nên theo dõi gì",
+    body: "Ghi bồn cầu xuống chậm lúc nào, mùi có kéo dài, nắp hầm có ẩm không, và chỗ nào trong nhà vẫn thoát bình thường. Đừng mở nắp để tự kiểm.",
   },
 };

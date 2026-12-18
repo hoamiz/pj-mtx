@@ -80,7 +80,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
       heading: "Cách liên hệ MTX để tư vấn và sắp xếp lịch",
       level: 2,
       paragraphs: [
-        "Zalo hoặc điện thoại. Nêu các mục đã chuẩn bị. MTX hút hầm cầu tại Biên Hòa; khảo sát khi cần, thống nhất lịch rồi làm.",
+        "Nhắn MTX qua Zalo hoặc gọi điện, nêu loại nhà, dấu hiệu, nắp hầm ở đâu và xe vào hẻm được không. Khảo sát khi cần, thống nhất lịch rồi hút tại Biên Hòa.",
         "Đổi giờ thì báo sớm. Thanh toán và bảo hành — nếu áp dụng — trao đổi trực tiếp, không ghi số tháng trên bài.",
       ],
     },
@@ -107,7 +107,7 @@ export const khiNaoCanHutHamCau: BlogPost = {
     { href: "/hut-ham-cau-bien-hoa", label: "Dịch vụ hút hầm cầu Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Đã ghi dấu hiệu và lối xe thì đủ để hỏi lịch. Liên hệ MTX qua Zalo hoặc điện thoại để tư vấn hút hầm cầu tại Biên Hòa.",
+    title: "Trước khi hẹn hút",
+    body: "Chuẩn bị loại nhà, dấu hiệu đang gặp, nắp hầm ở đâu và xe vào hẻm được không. MTX tư vấn hút hầm tại Biên Hòa theo mặt bằng thực tế.",
   },
 };

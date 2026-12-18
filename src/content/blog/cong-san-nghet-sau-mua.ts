@@ -71,8 +71,7 @@ export const congSanNghetSauMua: BlogPost = {
       heading: "Khi nào nên liên hệ MTX",
       level: 2,
       paragraphs: [
-        "Song đã sạch mà sân vẫn đọng, nước tràn vào nhà, hoặc đọng kèm mùi — lúc đó nên gọi. MTX làm thông cống nghẹt và thông đường ống thoát nước tại Biên Hòa.",
-        "Nói rõ sân trước hay sau, mưa vừa hay to, đã nhặt rác chưa, nước có vào nhà không. Chi phí trao đổi theo việc thực tế.",
+        "Song sạch mà sân vẫn đọng, nước tràn vào nhà, hoặc đọng kèm mùi thì việc nhà ở miệng thoát đã hết. MTX thông đường ống thoát nước tại Biên Hòa khi cần xem ống dưới sân.",
       ],
     },
   ],
@@ -90,7 +89,7 @@ export const congSanNghetSauMua: BlogPost = {
     {
       question: "Nước mưa tràn vào nhà thì làm gì trước?",
       answer:
-        "Ngừng xả thêm nước trong nhà nếu có thể, nhặt rác trên song, tránh mở nắp hầm. Rồi mô tả hiện trường khi liên hệ Zalo hoặc điện thoại.",
+        "Ngừng xả thêm nước trong nhà nếu có thể, nhặt rác trên song, tránh mở nắp hầm.",
     },
   ],
   relatedSlugs: [
@@ -102,7 +101,7 @@ export const congSanNghetSauMua: BlogPost = {
     { href: "/thong-cong-bien-hoa", label: "Dịch vụ thông cống Biên Hòa" },
   ],
   closing: {
-    title: "Bước tiếp theo",
-    body: "Sân vẫn đọng sau khi đã nhặt rác trên song thì nên nhờ xem ống, không chọc sâu thêm. Liên hệ MTX qua Zalo hoặc điện thoại.",
+    title: "Việc nhà làm được",
+    body: "Quét sân, nhặt lá trên song, đừng để chậu cây chắn miệng thoát. Song sạch mà nước vẫn đứng thì dừng chọc sâu — ống dưới nền không xử lý bằng chổi.",
   },
 };
