@@ -9,9 +9,9 @@ export const thongCongBangMayLoXo: BlogPost = {
   seoTitle: "Thông cống máy lò xo Biên Hòa – MTX",
   dateModified: "2026-12-16",
   metaDescription:
-    "Máy lò xo dùng để thông cống nghẹt, phễu sàn bếp và bồn cầu khi tắc cục bộ. MTX khảo sát tại Biên Hòa trước khi chọn cách làm, không cam kết thông mọi nhà.",
+    "Máy lò xo phá nút tóc, giấy gần miệng thoát: phễu bếp, sàn tắm, bồn cầu. Khi nào phù hợp, khi nào phải bàn phương án khác, không tự luồn dây công suất lớn.",
   description:
-    "Máy lò xo phù hợp tắc cục bộ ở phễu sàn, bồn rửa, bồn cầu — và khi nào cần phương án khác.",
+    "Máy lò xo cho tắc cục bộ ở phễu sàn, bồn rửa, bồn cầu — và lúc cần cách khác.",
   datePublished: "2026-12-02",
   cover: {
     src: media.drain.src,
@@ -34,8 +34,8 @@ export const thongCongBangMayLoXo: BlogPost = {
     },
   ],
   intro: [
-    "Máy lò xo (dây xoắn) là thiết bị thông cống MTX dùng khi tắc nằm ở đoạn ống gần miệng thoát: phễu sàn bếp, ống nhà tắm, bồn cầu. Ảnh hiện trường trên bài là công việc thực tế, không phải minh họa dựng studio.",
-    "Máy lò xo không thay cho mọi trường hợp. Ống vỡ, cặn dầu cứng trên đoạn dài, hoặc đường ống phải đào mới xem xét được sau khảo sát. MTX không cam kết “thông một lần hết mọi nhà”.",
+    "Bồn cầu ục, phễu bếp đọng: nhiều nhà nghĩ ngay đến “thông lò xo”. Dây xoắn đưa vào lòng ống, phá nút tóc, giấy, xơ vải gần miệng thoát. Ảnh trên bài là việc đã làm tại hiện trường, không phải studio.",
+    "Lò xo không phải chìa khóa mọi tắc. Ống vỡ, mỡ đặc đoạn dài, hoặc phải mở nền thì cần xem nhà rồi mới nói. Không có cam kết thông một lần cho mọi ống.",
   ],
   sections: [
     {
@@ -43,8 +43,8 @@ export const thongCongBangMayLoXo: BlogPost = {
       heading: "Máy lò xo làm được việc gì",
       level: 2,
       paragraphs: [
-        "Dây xoắn đưa vào lòng ống, phá nút tóc, giấy, xơ vải hoặc cục tắc gần miệng thoát. Phễu sàn bếp và bồn cầu là hai vị trí hay gặp tại hộ gia đình, nhà trọ, quán ăn Biên Hòa.",
-        "Nhân viên quan sát nước có rút lại không sau khi chạy dây. Nếu nước vẫn ứ, tắc có thể nằm sâu hơn hoặc do đoạn ống khác — lúc đó không cố nhồi dây thêm.",
+        "Dây xoắn đi trong lòng ống đã có, từ miệng thoát. Phá nút gần phễu sàn bếp, ống nhà tắm, cổ bồn cầu — vị trí hay gặp ở nhà phố, nhà trọ, quán ăn.",
+        "Sau khi chạy dây, nhìn nước có rút không. Vẫn ứ thì tắc có thể sâu hơn hoặc ở nhánh khác. Lúc đó không cố nhồi dây thêm.",
       ],
     },
     {
@@ -52,8 +52,8 @@ export const thongCongBangMayLoXo: BlogPost = {
       heading: "Khi nào phương pháp này phù hợp",
       level: 2,
       paragraphs: [
-        "Phù hợp khi một điểm thoát chậm hoặc nghẹt, các điểm khác vẫn bình thường, và miệng ống tiếp cận được. Bồn cầu ục ục, trào bọt, phễu bếp đọng nước thường thuộc nhóm này sau khi loại trừ hầm đầy.",
-        "Không phù hợp nếu phải đục sàn, đào ống, hoặc ống đã vỡ. Những tình huống đó nằm ở bài về đào ống và đục sàn, không giải quyết bằng lò xo tại miệng thoát.",
+        "Một điểm chậm hoặc nghẹt, chỗ khác bình thường, miệng ống tiếp cận được. Bồn cầu trào bọt, phễu bếp đọng thường thuộc nhóm này — sau khi đã loại trừ khả năng hầm đầy.",
+        "Không phù hợp nếu phải đục sàn, đào ống, hoặc ống đã vỡ. Những tình huống đó nằm ở bài đào ống và đục sàn.",
       ],
     },
     {
@@ -61,8 +61,8 @@ export const thongCongBangMayLoXo: BlogPost = {
       heading: "Không tự luồn dây khi không có thiết bị",
       level: 2,
       paragraphs: [
-        "Dây xoắn công suất máy dễ làm trầy, kẹt hoặc thủng ống cũ nếu thao tác sai. Không đổ hóa chất mạnh rồi mới gọi thợ: hóa chất có thể ăn gioăng và làm khảo sát khó hơn.",
-        "Ghi vị trí nghẹt, nước trào chỗ nào, rồi liên hệ MTX. Khảo sát quyết định dùng lò xo hay phương án khác.",
+        "Dây máy dễ trầy, kẹt hoặc thủng ống cũ nếu thao tác sai. Đừng đổ hóa chất rồi mới gọi: chất còn trong ống, gioăng dễ hỏng, khảo sát khó hơn.",
+        "Ghi chỗ nghẹt, chỗ trào, rồi liên hệ. Dùng lò xo hay cách khác quyết định sau khi xem miệng ống.",
       ],
     },
     {
@@ -70,7 +70,7 @@ export const thongCongBangMayLoXo: BlogPost = {
       heading: "Sau khi thông xong cần theo dõi gì",
       level: 2,
       paragraphs: [
-        "Theo dõi nước thoát vài lần dùng tiếp theo. Nếu chậm lại ngay, có thể còn cặn hoặc nguyên nhân khác (dầu mỡ, hầm). MTX trao đổi bước tiếp khi khảo sát lại; điều kiện bảo hành (nếu áp dụng) trao đổi khi liên hệ.",
+        "Xả vài lần dùng tiếp theo. Chậm lại ngay có thể còn cặn, còn mỡ, hoặc nguyên nhân khác như hầm. Bước tiếp trao đổi khi xem lại. Điều kiện bảo hành — nếu có — nói khi liên hệ, không ghi mốc chung trên bài.",
       ],
     },
   ],
@@ -78,17 +78,17 @@ export const thongCongBangMayLoXo: BlogPost = {
     {
       question: "Máy lò xo thông được mọi loại tắc không?",
       answer:
-        "Không. Chủ yếu tắc cục bộ gần miệng thoát. Ống vỡ, tắc sâu, dầu đặc hoặc phải đào thì cần khảo sát phương án khác.",
+        "Không. Chủ yếu tắc cục bộ gần miệng thoát. Ống vỡ, tắc sâu, dầu đặc hoặc phải đào thì cần xem nhà rồi mới nói phương án khác.",
     },
     {
       question: "Thông bồn cầu trào có dùng máy lò xo không?",
       answer:
-        "Có thể, nếu tắc ở ống gần bồn và miệng tiếp cận được. Nước trào cũng có thể do hầm đầy — MTX xem tình trạng thực tế trước khi làm.",
+        "Có thể, nếu tắc ở ống gần bồn và miệng tiếp cận được. Nước trào cũng có thể do hầm đầy. Xem tình trạng thực tế trước khi chọn cách.",
     },
     {
-      question: "MTX nhận thông cống máy lò xo ở đâu?",
+      question: "Tự mua dây lò xo về nhà làm được không?",
       answer:
-        "Tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại MTX.",
+        "Không khuyến khích. Dây công suất lớn dễ kẹt, xước hoặc thủng ống cũ. An toàn hơn là dọn lưới, ngừng xả rác, rồi nhờ người có thiết bị nếu nước không rút.",
     },
   ],
   relatedSlugs: [
@@ -100,6 +100,6 @@ export const thongCongBangMayLoXo: BlogPost = {
   ],
   closing: {
     title: "Bước tiếp theo",
-    body: "Mô tả chỗ nghẹt (bếp, nhà tắm hay bồn cầu) cho MTX qua Zalo hoặc điện thoại để được tư vấn thông cống tại Biên Hòa.",
+    body: "Một điểm nghẹt, miệng ống nhìn thấy được thì lò xo thường là hướng xem xét. Liên hệ MTX qua Zalo hoặc điện thoại, nói bếp, nhà tắm hay bồn cầu.",
   },
 };

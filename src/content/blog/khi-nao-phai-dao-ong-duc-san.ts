@@ -8,9 +8,9 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
   seoTitle: "Khi nào đào ống, đục sàn – MTX Biên Hòa",
   dateModified: "2026-12-16",
   metaDescription:
-    "Đào ống hoặc đục sàn khi tắc không xử lý được từ miệng thoát, ống hỏng hoặc cần tiếp cận đoạn chôn. MTX khảo sát tại Biên Hòa, không đục mọi nhà.",
+    "Đục sàn không phải bước mặc định khi cống nghẹt. Dấu hiệu tắc dưới nền, khác gì thông lò xo, và những gì cần thống nhất trước khi mở gạch.",
   description:
-    "Phân biệt thông miệng ống với việc phải đào, đục sàn — và điều cần chuẩn bị trước khi đồng ý.",
+    "Phân biệt thông miệng ống với việc phải đào, đục sàn — và điều cần chốt trước khi đồng ý.",
   datePublished: "2026-12-02",
   cover: {
     src: "/images/work-dao-ong.jpg",
@@ -33,8 +33,8 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
     },
   ],
   intro: [
-    "Không phải tắc nào cũng phải đục gạch. Nhiều nhà chỉ cần thông từ phễu, bồn rửa hoặc bồn cầu. Đào ống hoặc đục sàn khi đoạn ống chôn dưới nền hỏng, lệch, hoặc tắc không với tới từ miệng thoát.",
-    "Ảnh trong bài là hiện trường MTX đã làm: đào rãnh, đục ô sàn, luồn ống. Việc này phá một phần nền nên cần thống nhất phạm vi trước khi làm — MTX không đục “cho chắc” trên mọi cuộc gọi.",
+    "Đục gạch không phải bước mặc định khi nước không rút. Nhiều nhà chỉ cần thông từ phễu, bồn rửa hoặc bồn cầu. Đào ống hay đục sàn khi đoạn chôn dưới nền hỏng, lệch, hoặc tắc không với tới từ miệng thoát.",
+    "Ảnh trong bài là hiện trường đã làm: đào rãnh, đục ô sàn, luồn ống. Việc này phá một phần nền nên phạm vi cần thống nhất trước — không đục “cho chắc” trên mọi cuộc gọi.",
   ],
   sections: [
     {
@@ -42,8 +42,8 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
       heading: "Dấu hiệu gợi ý tắc nằm dưới nền",
       level: 2,
       paragraphs: [
-        "Thông miệng thoát xong nước vẫn không rút, hoặc ứ ở nhiều điểm cùng một nhánh ống. Sàn ướt, nền phồng, nước rỉ gần rãnh ống cũ cũng là tín hiệu ống dưới nền có vấn đề.",
-        "Một dấu hiệu chưa đủ kết luận phải đục. Khảo sát xác định đoạn nào cần mở, đoạn nào chỉ thông.",
+        "Thông miệng thoát xong nước vẫn không rút, hoặc nhiều điểm trên cùng một nhánh cùng ứ. Sàn ướt, nền phồng, nước rỉ gần rãnh ống cũ cũng gợi ý ống dưới nền có vấn đề.",
+        "Một dấu hiệu chưa đủ để kết luận phải đục. Xem nhà rồi mới nói đoạn nào cần mở, đoạn nào chỉ thông.",
       ],
     },
     {
@@ -51,8 +51,8 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
       heading: "Khác gì với thông bằng máy lò xo",
       level: 2,
       paragraphs: [
-        "Lò xo làm việc trong lòng ống đã có, từ miệng thoát. Đào và đục là mở nền để nhìn, sửa hoặc thay đoạn ống. Thời gian, mặt bằng và dọn hiện trường khác nhau.",
-        "Nếu lò xo đủ, MTX không đề xuất đục. Nếu ống vỡ hoặc không luồn được, mới bàn phạm vi đào.",
+        "Lò xo làm trong lòng ống đã có, từ miệng thoát. Đào và đục là mở nền để nhìn, sửa hoặc thay đoạn. Thời gian, mặt bằng và dọn hiện trường khác nhau.",
+        "Nếu lò xo đủ thì không đề xuất đục. Ống vỡ hoặc không luồn được mới bàn phạm vi đào.",
       ],
     },
     {
@@ -60,8 +60,8 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
       heading: "Cần chuẩn bị mặt bằng thế nào",
       level: 2,
       paragraphs: [
-        "Dọn đồ quanh vị trí dự kiến mở sàn, cho biết lớp gạch/bê tông, và nhà có đang ở hay không. Nước máy có thể phải khóa tạm khi làm đoạn ống.",
-        "Phạm vi đục và hướng hoàn thiện nền sau khi xong (nếu có) trao đổi trực tiếp sau khi xem hiện trường.",
+        "Dọn đồ quanh chỗ dự kiến mở sàn, nói lớp gạch hay bê tông, nhà có đang ở hay không. Có lúc phải khóa nước máy tạm khi làm đoạn ống.",
+        "Phạm vi đục và hướng hoàn thiện nền — nếu có — trao đổi sau khi xem hiện trường, không chốt trên điện thoại.",
       ],
     },
     {
@@ -69,7 +69,7 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
       heading: "Sau khi mở sàn",
       level: 2,
       paragraphs: [
-        "Ống được xử lý hoặc thay đoạn hỏng, kiểm tra nước thoát rồi dọn hiện trường theo thỏa thuận. Hoàn thiện gạch/men phụ thuộc vật liệu nhà đang có; MTX nói rõ phần nào nằm trong công việc đã thống nhất.",
+        "Xử lý hoặc thay đoạn hỏng, kiểm tra nước thoát, dọn hiện trường theo thỏa thuận. Lát gạch lại phụ thuộc vật liệu nhà đang có và phần đã thống nhất — không mặc định mọi hiện trường đều lát xong trong cùng một gói.",
       ],
     },
   ],
@@ -77,17 +77,17 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
     {
       question: "Thông cống có bắt buộc đục sàn không?",
       answer:
-        "Không. Nhiều trường hợp chỉ thông từ miệng thoát. Đục sàn khi khảo sát cho thấy ống dưới nền không xử lý được từ trên.",
+        "Không. Nhiều nhà chỉ thông từ miệng thoát. Đục sàn khi xem nhà cho thấy ống dưới nền không xử lý được từ trên.",
     },
     {
       question: "Đục xong MTX có lát gạch lại không?",
       answer:
-        "Phần hoàn thiện nền trao đổi khi khảo sát, không mặc định lát lại mọi hiện trường.",
+        "Phần hoàn thiện nền trao đổi khi khảo sát. Không mặc định lát lại mọi hiện trường.",
     },
     {
-      question: "Làm ở Biên Hòa được không?",
+      question: "Đục một ô nhỏ có đủ không, hay phải phá cả phòng?",
       answer:
-        "MTX nhận nhu cầu tại Biên Hòa, Đồng Nai. Liên hệ Zalo hoặc điện thoại để khảo sát.",
+        "Tùy đoạn ống nằm đâu và hỏng thế nào. Phạm vi mở sàn chốt sau khi xem, không hứa trước một ô hay cả phòng.",
     },
   ],
   relatedSlugs: [
@@ -99,6 +99,6 @@ export const khiNaoPhaiDaoOngDucSan: BlogPost = {
   ],
   closing: {
     title: "Bước tiếp theo",
-    body: "Nếu đã thông miệng ống mà nước vẫn không thoát, mô tả vị trí và gửi MTX qua Zalo hoặc điện thoại để được tư vấn tại Biên Hòa.",
+    body: "Đã thông miệng ống mà nước vẫn không thoát thì có thể tắc nằm dưới nền. Liên hệ MTX qua Zalo hoặc điện thoại, mô tả vị trí sàn ướt hoặc nhánh nào chậm.",
   },
 };
