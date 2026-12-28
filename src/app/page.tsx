@@ -14,7 +14,8 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { siteConfig } from "@/config/site";
 import { homeFaqs } from "@/content/faq";
 import { homeContent } from "@/content/home";
-import { absoluteUrl, pageMetadata } from "@/lib/metadata";
+import { pageMetadata } from "@/lib/metadata";
+import { websiteGraphLd } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: siteConfig.title,
@@ -24,17 +25,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function Home() {
-  const websiteLd = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: siteConfig.name,
-    alternateName: siteConfig.shortName,
-    description: siteConfig.role,
-    ...(absoluteUrl("/") ? { url: absoluteUrl("/") } : {}),
-  };
   return (
     <>
-      <JsonLd data={websiteLd} />
+      <JsonLd data={websiteGraphLd()} />
       <HeroSection />
       <PainPoints />
       <section className="bg-surface">

@@ -190,3 +190,23 @@
 ## 16/12/2026 — Ba bài mẹo sinh hoạt
 
 - `cong-san-nghet-sau-mua`, `mui-hoi-cong-nha-tam`, `khong-tu-thong-cong-bang-hoa-chat`. Cover `blog-cong-san.jpg`, `blog-mui-hoi-tam.jpg`, `blog-khong-hoa-chat.jpg`. Không công thức hóa chất, không giá số.
+
+## 28/12/2026 — GBP + schema on-site
+
+- JSON-LD: `Organization` + `WebSite` trên trang chủ (`src/lib/schema.ts`). `Service` trên `/thong-cong-bien-hoa` và `/hut-ham-cau-bien-hoa`. Không `LocalBusiness`, không `address`, không rating giả.
+- `/lien-he`: NAP từ `siteConfig` (tên, SĐT 0962928125, Zalo, website, khu vực Biên Hòa Đồng Nai). Ghi rõ không công khai địa chỉ cửa hàng.
+- Sitemap live có `/`, `/thong-cong-bien-hoa`, `/hut-ham-cau-bien-hoa`. `robots.txt` Allow `/` + sitemap.
+
+### Điền Google Business Profile (làm trên Google, khớp web)
+
+- Tên: Môi Trường Xanh (MTX)
+- SĐT: 0962928125
+- Website: https://moitruongxanhbienhoa.com
+- Khu vực: Biên Hòa, Đồng Nai (service-area; không bịa số nhà)
+- Ảnh: `work-*` trên site. Review: khách thật sau việc.
+
+### Search Console
+
+- Sitemap: `https://moitruongxanhbienhoa.com/sitemap.xml` (đã có 3 URL chính). robots Allow `/`.
+- Live: trang chủ + hai trang dịch vụ trả về 200.
+- `site:` Google: trang chủ đã index. Hai URL dịch vụ chưa rõ trong kết quả `site:` — sau khi deploy schema, Request indexing các URL đó trong GSC.

@@ -9,12 +9,14 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { ContentImage } from "@/components/ui/content-image";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { JsonLd } from "@/components/seo/json-ld";
 import { drainFaqs } from "@/content/faq";
 import { drainCleaningContent as content } from "@/content/drain-cleaning";
 import { getPostsBySlugs } from "@/content/blog";
 import { contactHref } from "@/config/site";
 import { media } from "@/content/media";
 import { pageMetadata } from "@/lib/metadata";
+import { serviceLd } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Dịch Vụ Thông Cống Biên Hòa",
@@ -25,6 +27,14 @@ export const metadata: Metadata = pageMetadata({
 export default function DrainCleaningPage() {
   return (
     <>
+      <JsonLd
+        data={serviceLd({
+          name: content.title,
+          description: content.metaDescription,
+          path: "/thong-cong-bien-hoa",
+          serviceType: "Thông cống nghẹt",
+        })}
+      />
       <ServiceViewTracker serviceType="drain_cleaning" />
       <section className="bg-paper">
         <Container className="py-10 md:py-14">

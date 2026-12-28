@@ -10,11 +10,13 @@ import { Container } from "@/components/ui/container";
 import { ContentImage } from "@/components/ui/content-image";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { contactHref } from "@/config/site";
+import { JsonLd } from "@/components/seo/json-ld";
 import { septicFaqs } from "@/content/faq";
 import { media } from "@/content/media";
 import { septicPumpingContent as content } from "@/content/septic-pumping";
 import { getPostsBySlugs } from "@/content/blog";
 import { pageMetadata } from "@/lib/metadata";
+import { serviceLd } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   title: "Dịch Vụ Hút Hầm Cầu Biên Hòa",
@@ -25,6 +27,14 @@ export const metadata: Metadata = pageMetadata({
 export default function SepticPumpingPage() {
   return (
     <>
+      <JsonLd
+        data={serviceLd({
+          name: content.title,
+          description: content.metaDescription,
+          path: "/hut-ham-cau-bien-hoa",
+          serviceType: "Hút hầm cầu",
+        })}
+      />
       <ServiceViewTracker serviceType="septic_pumping" />
       <section className="bg-paper">
         <Container className="py-10 md:py-14">
